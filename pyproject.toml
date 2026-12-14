@@ -1,0 +1,73 @@
+[project]
+name = "agentic-rag"
+version = "2.0.0rc2"
+description = "Cedar — Evidence-grounded research agent for papers and technical documents"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "langchain>=1.0,<2.0",
+    "langchain-community>=0.4,<1.0",
+    "langchain-openai>=1.0,<2.0",
+    "langchain-qdrant>=1.0,<2.0",
+    "langchain-text-splitters>=1.0,<2.0",
+    "langgraph>=1.0,<2.0",
+    "langgraph-checkpoint-sqlite",
+    "openai>=1.66,<3.0",
+    "httpx>=0.28,<1.0",
+    "qdrant-client>=1.13,<2.0",
+    "fastapi>=0.115,<1.0",
+    "python-multipart>=0.0.20,<1.0",
+    "uvicorn[standard]>=0.34,<1.0",
+    "sqlalchemy[asyncio]>=2.0,<3.0",
+    "aiosqlite>=0.20,<1.0",
+    "alembic>=1.14,<2.0",
+    "pydantic-settings>=2.7,<3.0",
+    "pymupdf>=1.25,<2.0",
+    "docx2txt>=0.8,<1.0",
+    "tavily-python>=0.5,<1.0",
+    "trafilatura>=2.0,<3.0",
+    "argon2-cffi>=23.1,<26.0",
+    "structlog>=24.4,<26.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<9.0",
+    "pytest-asyncio>=0.25,<1.0",
+    "pytest-cov>=6.0,<7.0",
+    "pytest-httpx>=0.35,<1.0",
+    "pytest-playwright>=0.7,<1.0",
+    "ruff>=0.9,<1.0",
+    "mypy>=1.14,<2.0",
+    "pywin32>=312; sys_platform == 'win32'",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "SIM"]
+ignore = [
+    "B008",  # FastAPI dependency injection intentionally calls Depends in defaults.
+    "UP046", # Generic compatibility syntax remains clearer for the current codebase.
+    "UP047",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"app/agent/prompts.py" = ["E501"]
+"app/retrieval/reranker.py" = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.mypy]
+python_version = "3.12"
+strict = false
+check_untyped_defs = true
+no_implicit_optional = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

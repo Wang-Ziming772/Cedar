@@ -1,0 +1,6830 @@
+{
+  "resource": {
+    "limit_mib": 8192,
+    "min_ram_mib": 14543,
+    "min_commit_mib": 37889,
+    "cpu_mask": 983040,
+    "initial_gpu_free_mib": 13231,
+    "min_gpu_free_mib": 10457,
+    "exit_code": 0,
+    "peak_job_mib": 6889,
+    "seconds": 16.83
+  },
+  "source": {
+    "backend": {
+      "sha256": "78870e1d7857f5e48608ee910945c5be80a0dd659e9a8c813091e6f7ea9be0f2",
+      "count": 161
+    },
+    "evaluation": {
+      "sha256": "80b1c9b33687f5f51e31b1f99e7d3d329dddf7515ba213f9aa3b9ee79f72d775",
+      "count": 26
+    },
+    "desktop": {
+      "sha256": "925bbc4cd50d8826b6a6416c5891ab119870d2d18e2e3115c7885d941f55c957",
+      "count": 71
+    }
+  },
+  "summary": {
+    "expected_cells": 30,
+    "exact_cells": 30,
+    "blank_cells": 7,
+    "pairs": 435,
+    "calculations": 68,
+    "invalid_calculations": 0,
+    "unresolved_discrepancies": 2,
+    "indexed": true,
+    "rows": 37,
+    "measurements": 30,
+    "locations": 186,
+    "revisions": 3,
+    "rechecked": 1,
+    "counts": {
+      "comparable": 68,
+      "incomparable": 209,
+      "insufficient": 156,
+      "conflict": 0,
+      "discrepancy": 2,
+      "agreement": 0
+    }
+  },
+  "values": [
+    {
+      "row": 1,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BM25 (Lucene, no tuning)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "16.7",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        331.82,
+        124.11,
+        349.25,
+        134.07
+      ]
+    },
+    {
+      "row": 2,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BM25 (Lucene, no tuning)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "16.5",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        364.5,
+        124.11,
+        381.94,
+        134.07
+      ]
+    },
+    {
+      "row": 3,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "KNRM (Xiong et al., 2017)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "21.8",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        331.82,
+        156.99,
+        349.25,
+        166.95
+      ]
+    },
+    {
+      "row": 4,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "KNRM (Xiong et al., 2017)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "19.8",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        364.5,
+        156.99,
+        381.94,
+        166.95
+      ]
+    },
+    {
+      "row": 5,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "Conv-KNRM (Dai et al., 2018)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "29.0",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        331.82,
+        167.94,
+        349.25,
+        177.91
+      ]
+    },
+    {
+      "row": 6,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "Conv-KNRM (Dai et al., 2018)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "27.1",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        364.5,
+        167.94,
+        381.94,
+        177.91
+      ]
+    },
+    {
+      "row": 7,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "IRNet†",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "27.8",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        331.82,
+        179.69,
+        349.25,
+        189.65
+      ]
+    },
+    {
+      "row": 8,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "IRNet†",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "28.1",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        364.5,
+        179.69,
+        381.94,
+        189.65
+      ]
+    },
+    {
+      "row": 9,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BERT Base",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "34.7",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        331.82,
+        201.32,
+        349.25,
+        211.28
+      ]
+    },
+    {
+      "row": 10,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BERT Large",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "36.5",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        331.82,
+        212.28,
+        349.25,
+        222.24
+      ]
+    },
+    {
+      "row": 11,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BERT Large",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "35.8",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        364.5,
+        212.28,
+        381.94,
+        222.24
+      ]
+    },
+    {
+      "row": 12,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BM25 (oﬃcial)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "16.7",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.61,
+        99.69,
+        230.48,
+        107.66
+      ]
+    },
+    {
+      "row": 13,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BM25 (oﬃcial)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "16.5",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        283.96,
+        99.69,
+        296.83,
+        107.66
+      ]
+    },
+    {
+      "row": 14,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "KNRM",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "19.8",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.61,
+        114.13,
+        230.48,
+        122.11
+      ]
+    },
+    {
+      "row": 15,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "KNRM",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "19.8",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        283.96,
+        114.13,
+        296.84,
+        122.11
+      ]
+    },
+    {
+      "row": 16,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "Duet",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "24.3",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.61,
+        124.1,
+        230.48,
+        132.07
+      ]
+    },
+    {
+      "row": 17,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "Duet",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "24.5",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        283.96,
+        124.1,
+        296.84,
+        132.07
+      ]
+    },
+    {
+      "row": 18,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "fastText+ConvKNRM",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "29.0",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.61,
+        134.06,
+        230.48,
+        142.03
+      ]
+    },
+    {
+      "row": 19,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "fastText+ConvKNRM",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "27.7",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        283.96,
+        134.06,
+        296.84,
+        142.03
+      ]
+    },
+    {
+      "row": 20,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BERTbase [25]",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "34.7",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.6,
+        144.02,
+        230.47,
+        151.99
+      ]
+    },
+    {
+      "row": 21,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BERTbase (our training)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "36.0",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.6,
+        153.99,
+        230.47,
+        161.96
+      ]
+    },
+    {
+      "row": 22,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BERTlarge [25]",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "36.5",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.6,
+        163.95,
+        230.48,
+        171.92
+      ]
+    },
+    {
+      "row": 23,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BERTlarge [25]",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "35.9",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        283.96,
+        163.95,
+        296.83,
+        171.92
+      ]
+    },
+    {
+      "row": 24,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "ColBERT (over BERTbase)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": "34.9",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        217.6,
+        178.4,
+        230.48,
+        186.37
+      ]
+    },
+    {
+      "row": 25,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "ColBERT (over BERTbase)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": "34.9",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        283.96,
+        178.4,
+        296.83,
+        186.37
+      ]
+    },
+    {
+      "row": 26,
+      "paper": "monot5",
+      "page": 4,
+      "table": "1",
+      "model": "BM25",
+      "dataset": "MS MARCO",
+      "split": "development set",
+      "metric": "MRR",
+      "k": "10",
+      "score": ".184",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2003.06713v1#page=4",
+      "bbox": [
+        342.84,
+        86.51,
+        360.42,
+        96.48
+      ]
+    },
+    {
+      "row": 27,
+      "paper": "monot5",
+      "page": 4,
+      "table": "1",
+      "model": "+ BERT-large [10]",
+      "dataset": "MS MARCO",
+      "split": "development set",
+      "metric": "MRR",
+      "k": "10",
+      "score": ".372",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2003.06713v1#page=4",
+      "bbox": [
+        342.84,
+        97.43,
+        360.42,
+        107.4
+      ]
+    },
+    {
+      "row": 28,
+      "paper": "monot5",
+      "page": 4,
+      "table": "1",
+      "model": "+ T5-base",
+      "dataset": "MS MARCO",
+      "split": "development set",
+      "metric": "MRR",
+      "k": "10",
+      "score": ".363",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2003.06713v1#page=4",
+      "bbox": [
+        342.84,
+        108.35,
+        360.42,
+        118.32
+      ]
+    },
+    {
+      "row": 29,
+      "paper": "monot5",
+      "page": 4,
+      "table": "1",
+      "model": "+ T5-large",
+      "dataset": "MS MARCO",
+      "split": "development set",
+      "metric": "MRR",
+      "k": "10",
+      "score": ".383",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2003.06713v1#page=4",
+      "bbox": [
+        342.84,
+        119.16,
+        360.42,
+        129.13
+      ]
+    },
+    {
+      "row": 30,
+      "paper": "monot5",
+      "page": 4,
+      "table": "1",
+      "model": "+ T5-3B",
+      "dataset": "MS MARCO",
+      "split": "development set",
+      "metric": "MRR",
+      "k": "10",
+      "score": ".382",
+      "status": "supported",
+      "reason": "",
+      "pdf": "https://arxiv.org/pdf/2003.06713v1#page=4",
+      "bbox": [
+        342.84,
+        130.08,
+        360.42,
+        140.05
+      ]
+    },
+    {
+      "row": 31,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BM25 (Anserini, tuned)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        338.88,
+        135.07,
+        342.19,
+        145.03
+      ]
+    },
+    {
+      "row": 32,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BM25 (Anserini, tuned)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        371.56,
+        135.07,
+        374.88,
+        145.03
+      ]
+    },
+    {
+      "row": 33,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "Co-PACRR⋆(MacAvaney et al., 2017)",
+      "dataset": "MS MARCO",
+      "split": "Dev",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        338.88,
+        146.03,
+        342.19,
+        155.99
+      ]
+    },
+    {
+      "row": 34,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "Co-PACRR⋆(MacAvaney et al., 2017)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        371.56,
+        146.03,
+        374.88,
+        155.99
+      ]
+    },
+    {
+      "row": 35,
+      "paper": "monobert",
+      "page": 3,
+      "table": "1",
+      "model": "BERT Base",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/1901.04085v5#page=3",
+      "bbox": [
+        371.56,
+        201.32,
+        374.88,
+        211.28
+      ]
+    },
+    {
+      "row": 36,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BERTbase [25]",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        289.05,
+        144.02,
+        291.74,
+        151.99
+      ]
+    },
+    {
+      "row": 37,
+      "paper": "colbert",
+      "page": 7,
+      "table": "1",
+      "model": "BERTbase (our training)",
+      "dataset": "MS MARCO",
+      "split": "Eval",
+      "metric": "MRR",
+      "k": "10",
+      "score": null,
+      "status": "insufficient",
+      "reason": "source_blank",
+      "pdf": "https://arxiv.org/pdf/2004.12832v2#page=7",
+      "bbox": [
+        289.05,
+        153.99,
+        291.74,
+        161.96
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "left": 1,
+      "right": 2,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 3,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "5.1"
+    },
+    {
+      "left": 1,
+      "right": 4,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 5,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "12.3"
+    },
+    {
+      "left": 1,
+      "right": 6,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 7,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "11.1"
+    },
+    {
+      "left": 1,
+      "right": 8,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 9,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "18.0"
+    },
+    {
+      "left": 1,
+      "right": 10,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "19.8"
+    },
+    {
+      "left": 1,
+      "right": 11,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 12,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 14,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 16,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 18,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 20,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 21,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 22,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 24,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 1,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 3,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 4,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "3.3"
+    },
+    {
+      "left": 2,
+      "right": 5,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 6,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "10.6"
+    },
+    {
+      "left": 2,
+      "right": 7,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 8,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "11.6"
+    },
+    {
+      "left": 2,
+      "right": 9,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 10,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 11,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "19.3"
+    },
+    {
+      "left": 2,
+      "right": 12,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 13,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 14,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 15,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 17,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 19,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 23,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 25,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 2,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 4,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 5,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.2"
+    },
+    {
+      "left": 3,
+      "right": 6,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 7,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "6.0"
+    },
+    {
+      "left": 3,
+      "right": 8,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 9,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "12.9"
+    },
+    {
+      "left": 3,
+      "right": 10,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "14.7"
+    },
+    {
+      "left": 3,
+      "right": 11,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 12,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 14,
+      "status": "discrepancy",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 16,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 18,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 20,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 21,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 22,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 24,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 3,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 5,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 6,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.3"
+    },
+    {
+      "left": 4,
+      "right": 7,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 8,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "8.3"
+    },
+    {
+      "left": 4,
+      "right": 9,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 10,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 11,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "16.0"
+    },
+    {
+      "left": 4,
+      "right": 12,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 13,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 14,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 15,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 17,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 19,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 23,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 25,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 4,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 6,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 7,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "-1.2"
+    },
+    {
+      "left": 5,
+      "right": 8,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 9,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "5.7"
+    },
+    {
+      "left": 5,
+      "right": 10,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.5"
+    },
+    {
+      "left": 5,
+      "right": 11,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 12,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 14,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 16,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 18,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 20,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 21,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 22,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 24,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 5,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 7,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 8,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "1.0"
+    },
+    {
+      "left": 6,
+      "right": 9,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 10,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 11,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "8.7"
+    },
+    {
+      "left": 6,
+      "right": 12,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 13,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 14,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 15,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 17,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 19,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 23,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 25,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 6,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 8,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 9,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "6.9"
+    },
+    {
+      "left": 7,
+      "right": 10,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "8.7"
+    },
+    {
+      "left": 7,
+      "right": 11,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 12,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 14,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 16,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 18,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 20,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 21,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 22,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 24,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 7,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 9,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 10,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 11,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.7"
+    },
+    {
+      "left": 8,
+      "right": 12,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 13,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 14,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 15,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 17,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 19,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 23,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 25,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 8,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 10,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "1.8"
+    },
+    {
+      "left": 9,
+      "right": 11,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 12,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 14,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 16,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 18,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 20,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 21,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 22,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 24,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 9,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 11,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 12,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 14,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 16,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 18,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 20,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 21,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 22,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 24,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 10,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 12,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 13,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 14,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 15,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 17,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 19,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 23,
+      "status": "discrepancy",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 25,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 11,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 13,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 14,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "3.1"
+    },
+    {
+      "left": 12,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 16,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.6"
+    },
+    {
+      "left": 12,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 18,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "12.3"
+    },
+    {
+      "left": 12,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 20,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "18.0"
+    },
+    {
+      "left": 12,
+      "right": 21,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "19.3"
+    },
+    {
+      "left": 12,
+      "right": 22,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "19.8"
+    },
+    {
+      "left": 12,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "18.2"
+    },
+    {
+      "left": 12,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 12,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 14,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 15,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "3.3"
+    },
+    {
+      "left": 13,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 17,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "8.0"
+    },
+    {
+      "left": 13,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 19,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "11.2"
+    },
+    {
+      "left": 13,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 23,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "19.4"
+    },
+    {
+      "left": 13,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 25,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "18.4"
+    },
+    {
+      "left": 13,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 13,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 15,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 16,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "4.5"
+    },
+    {
+      "left": 14,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 18,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "9.2"
+    },
+    {
+      "left": 14,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 20,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "14.9"
+    },
+    {
+      "left": 14,
+      "right": 21,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "16.2"
+    },
+    {
+      "left": 14,
+      "right": 22,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "16.7"
+    },
+    {
+      "left": 14,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "15.1"
+    },
+    {
+      "left": 14,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 14,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 16,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 17,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "4.7"
+    },
+    {
+      "left": 15,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 19,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.9"
+    },
+    {
+      "left": 15,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 23,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "16.1"
+    },
+    {
+      "left": 15,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 25,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "15.1"
+    },
+    {
+      "left": 15,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 15,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 17,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 18,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "4.7"
+    },
+    {
+      "left": 16,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 20,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "10.4"
+    },
+    {
+      "left": 16,
+      "right": 21,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "11.7"
+    },
+    {
+      "left": 16,
+      "right": 22,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "12.2"
+    },
+    {
+      "left": 16,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "10.6"
+    },
+    {
+      "left": 16,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 16,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 18,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 19,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "3.2"
+    },
+    {
+      "left": 17,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 23,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "11.4"
+    },
+    {
+      "left": 17,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 25,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "10.4"
+    },
+    {
+      "left": 17,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 17,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 19,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 20,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "5.7"
+    },
+    {
+      "left": 18,
+      "right": 21,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.0"
+    },
+    {
+      "left": 18,
+      "right": 22,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.5"
+    },
+    {
+      "left": 18,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "5.9"
+    },
+    {
+      "left": 18,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 18,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 20,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 21,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 22,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 23,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "8.2"
+    },
+    {
+      "left": 19,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 25,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "7.2"
+    },
+    {
+      "left": 19,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 19,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 21,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "1.3"
+    },
+    {
+      "left": 20,
+      "right": 22,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "1.8"
+    },
+    {
+      "left": 20,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "0.2"
+    },
+    {
+      "left": 20,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 20,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 22,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "0.5"
+    },
+    {
+      "left": 21,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "-1.1"
+    },
+    {
+      "left": 21,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 21,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 23,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 24,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "-1.6"
+    },
+    {
+      "left": 22,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 22,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 23,
+      "right": 24,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 23,
+      "right": 25,
+      "status": "comparable",
+      "scope": "column",
+      "different": [],
+      "missing": [],
+      "right_minus_left": "-1.0"
+    },
+    {
+      "left": 23,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 23,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 23,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 23,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 23,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 24,
+      "right": 25,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 24,
+      "right": 26,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 24,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 24,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 24,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 24,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "protocol",
+      "different": [],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 25,
+      "right": 26,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 25,
+      "right": 27,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 25,
+      "right": 28,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 25,
+      "right": 29,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 25,
+      "right": 30,
+      "status": "incomparable",
+      "scope": "protocol",
+      "different": [
+        "split"
+      ],
+      "missing": [
+        "language",
+        "protocol",
+        "candidates",
+        "baseline",
+        "unit"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 26,
+      "right": 27,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 26,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 26,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 26,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 27,
+      "right": 28,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 27,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 27,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 28,
+      "right": 29,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 28,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    },
+    {
+      "left": 29,
+      "right": 30,
+      "status": "insufficient",
+      "scope": "column",
+      "different": [],
+      "missing": [
+        "protocol"
+      ],
+      "right_minus_left": null
+    }
+  ]
+}

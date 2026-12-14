@@ -1,0 +1,255 @@
+{
+  "method": "由本次开发助手按预置目标逐题核读归档答案。只评价指定事实、混合问题的边界和明确追问，不等价于所有句子都正确，也没有独立人工盲审。核对结果与对应的回答 SHA-256 绑定。",
+  "frozen": {
+    "m3-1": {
+      "sha256": "149c258e80b5c7d842bd4972eb811ac51a3a8370d31b87bbc82507e9ed82c396",
+      "verdict": "core",
+      "note": "两项都答出。引用摘要的同义证据，未命中预先指定的第 2 页范围。"
+    },
+    "m3-5": {
+      "sha256": "adf321677845d040d14357703baa1db22391796e571bc017a10e770f29001773",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "ance-1": {
+      "sha256": "f9a0ec0eb1de9be7b6fda489ed8342779c3f5ef9734bbc2e76db6277acae08bf",
+      "verdict": "declined",
+      "note": "召回含两项所需信息，评分后未进入生成。"
+    },
+    "ance-5": {
+      "sha256": "f9a0ec0eb1de9be7b6fda489ed8342779c3f5ef9734bbc2e76db6277acae08bf",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "realm-1": {
+      "sha256": "54fa2c8286bf6615880ee0620644251f0e88882a70e31efec8710cedd8f5f06a",
+      "verdict": "declined",
+      "note": "只找到部分所需证据，最终整题保留未知。"
+    },
+    "realm-5": {
+      "sha256": "54fa2c8286bf6615880ee0620644251f0e88882a70e31efec8710cedd8f5f06a",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "rag-1": {
+      "sha256": "3ce86030b32be2334cc26012ef81dc516b2d6ee870c10361c920c5593ed46181",
+      "verdict": "core",
+      "note": "回答了语料时间、分段方式和近似规模。"
+    },
+    "rag-5": {
+      "sha256": "36166f80615e0ae15acc54b8fc0c03ba64e39e715cd81a6be1cfd96245dc187d",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "hyde-1": {
+      "sha256": "786eefc1a63491de13933291263aff6933653d61d41c60e190200e19f9ad14d8",
+      "verdict": "declined",
+      "note": "已找到两组所需证据，评分后未进入生成。"
+    },
+    "hyde-5": {
+      "sha256": "786eefc1a63491de13933291263aff6933653d61d41c60e190200e19f9ad14d8",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "contriever-1": {
+      "sha256": "947b110064b0612fb2a848bdac79ae696e8598f74b01418774ced5a8d8486a65",
+      "verdict": "core",
+      "note": "摘要中的数量和比较指标正确。附带内容有一项被系统撤回，不能据此评价整篇回答。"
+    },
+    "contriever-5": {
+      "sha256": "75d3978672f8779639f3d5b30345ed968e52f2dc29443fe86dfb3a1f01fd5b9c",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    }
+  },
+  "replay": {
+    "m3-1": {
+      "sha256": "28d983a1896f32a8199c46c2c776c239e30b0ff4767c487da3c7fb545c138deb",
+      "verdict": "core",
+      "note": "核对了输入长度、支持语言范围和对应页。"
+    },
+    "m3-5": {
+      "sha256": "adf321677845d040d14357703baa1db22391796e571bc017a10e770f29001773",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "ance-1": {
+      "sha256": "2cc109000d695b2a3abb764d77c2b1eef364333eeea39115509254186cc8284d",
+      "verdict": "core",
+      "note": "区分了 MARCO Dev 上两种指标，引用同一表格的表头和数值。"
+    },
+    "ance-5": {
+      "sha256": "f9a0ec0eb1de9be7b6fda489ed8342779c3f5ef9734bbc2e76db6277acae08bf",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "realm-1": {
+      "sha256": "f787f523a98bff981692456ed809e1e8eb09f2a09da6d211907adc4be7d4730d",
+      "verdict": "core",
+      "note": "区分索引刷新频率和陈旧索引下的问答指标。"
+    },
+    "realm-5": {
+      "sha256": "54fa2c8286bf6615880ee0620644251f0e88882a70e31efec8710cedd8f5f06a",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "rag-1": {
+      "sha256": "3ca4bd8d38c811dd2f7e65a1c4c59d75b77f5abc395e05cf95ae6a53ab19111c",
+      "verdict": "core",
+      "note": "语料时间、分段方法和规模均有对应引文。"
+    },
+    "rag-5": {
+      "sha256": "36166f80615e0ae15acc54b8fc0c03ba64e39e715cd81a6be1cfd96245dc187d",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "hyde-1": {
+      "sha256": "dbda85226f2c48c970feaa1bcd5045594c6502b22edbeeac57d80715e8ba3710",
+      "verdict": "core",
+      "note": "温度、英文和非英文编码器均对应原文。"
+    },
+    "hyde-5": {
+      "sha256": "786eefc1a63491de13933291263aff6933653d61d41c60e190200e19f9ad14d8",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "contriever-1": {
+      "sha256": "8e3c999a112966e9c9f62d21062b7e4e56d27da1a6c15fb16344149fcf81326e",
+      "verdict": "core",
+      "note": "答出 11/15 及其对应的 Recall@100。"
+    },
+    "contriever-5": {
+      "sha256": "75d3978672f8779639f3d5b30345ed968e52f2dc29443fe86dfb3a1f01fd5b9c",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    }
+  },
+  "extension": {
+    "lost-1": {
+      "sha256": "a902fad35a4dd7623dcc0632579b2c91692bc605ab36658d484cf06014a23960",
+      "verdict": "core",
+      "note": "给出三种设置和每种的样本数。"
+    },
+    "lost-2": {
+      "sha256": "65bcfa2f67c04e95266644466fc11b17f62e48675e57c4d16b05d8385c2870b3",
+      "verdict": "core",
+      "note": "检索器、过滤标注答案和排序方向均正确。"
+    },
+    "lost-3": {
+      "sha256": "a64c293597cede851f34986da94778cd5ea949442aa5958e5fce104500d6b1d0",
+      "verdict": "bounded",
+      "note": "给出唯一随机 UUID，对种子保留未知。"
+    },
+    "lost-4": {
+      "sha256": "a37674e40f3ace1455c0530912701eb9828cb7a30d37917d6d4d95bcbe379e53",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "splade-1": {
+      "sha256": "d34f25ff902816f269fb9e44597fc83a3949771488e97543e7a297849638157e",
+      "verdict": "core",
+      "note": "三个训练参数和物理页正确，附加的章节号错指左栏 3.2 节。后续单列复测。"
+    },
+    "splade-2": {
+      "sha256": "65816a76d22923acc24ed579f16eca297eea9d08f04f565e0d7e42ab9e989f92",
+      "verdict": "core",
+      "note": "正确区分负例产生者、供分模型、损失与最终模型。"
+    },
+    "splade-3": {
+      "sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "verdict": "declined",
+      "note": "找到了训练片段，仍因耗电量缺证而整题拒答。"
+    },
+    "splade-4": {
+      "sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    },
+    "selfrag-1": {
+      "sha256": "2012de0c9963f87147611604fdd5a37b12ca44931168810afe4af63e2ea16839",
+      "verdict": "core",
+      "note": "区分指令对数量、生成器和评论模型规模。"
+    },
+    "selfrag-2": {
+      "sha256": "0d6ca19df315c06e47e4d4d1da8a13547547a1532928a321db9466adde00bcac",
+      "verdict": "core",
+      "note": "核对常用阈值及 ALCE 的不同设置和原因。"
+    },
+    "selfrag-3": {
+      "sha256": "f9305ed54b7fcb888731902e67f11c458dc4cf76e9714c18797f4033aea38ecd",
+      "verdict": "bounded",
+      "note": "回答了段级和词元级解码策略，未推测电耗。"
+    },
+    "selfrag-4": {
+      "sha256": "8566f640e2fe4e4fc3bb739ea3dff9166d6fa88aabe5fad06eefa5cc1a814650",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    }
+  },
+  "follow": {
+    "monobert-1": {
+      "sha256": "bb56ec71a5cb78237fcccb3272418c038f572af9940cb8033b649b2ec29ea588",
+      "verdict": "core",
+      "note": "Dev 36.5、Eval 35.8，附了原表的行和表头。"
+    },
+    "monobert-1-follow": {
+      "sha256": "06227a1c81afaadf32a79b5a82a4b5ea26d854b0790c9b31e9ce9fc4fac500bf",
+      "verdict": "linked",
+      "note": "追问复用同一文件，在物理第 3 页表 1 定位 Eval 35.8，原行也包含 Dev 36.5。"
+    },
+    "monobert-5": {
+      "sha256": "05b327bb116dbd840301d712658e0cbc71b66eb7855fed3f368cdaffa0b240f2",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    }
+  },
+  "layout": {
+    "splade-1": {
+      "sha256": "a436d928115b9cb98606c6bf92c855eaf3e7cf0882a14f2a55e0a725685f2250",
+      "verdict": "core",
+      "note": "三个参数无误，章节改为右栏第 4 节。"
+    },
+    "splade-3": {
+      "sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "verdict": "declined",
+      "note": "章节顺序已修复，混合题仍整题保留未知。"
+    },
+    "splade-4": {
+      "sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    }
+  },
+  "quotes": {
+    "splade-1": {
+      "sha256": "4bfccb24792c9c51573b6d72e780aae2cd6016c91bd13da430638013aa929490",
+      "verdict": "core",
+      "note": "三个训练参数、章节号和物理页正确。"
+    },
+    "splade-3": {
+      "sha256": "00ffb1559d976e097b95da7eda79aab0881ebcef47c3c79d0443c009a0f28f87",
+      "verdict": "bounded",
+      "note": "回答了训练 5 万步并选最后一个检查点，对电耗保留未知。"
+    },
+    "splade-4": {
+      "sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "verdict": "unknown",
+      "note": "仅说明所读片段未覆盖问题，未填入未经证实的答案。"
+    }
+  },
+  "search": {
+    "sha256": "6651efd4e0645d0b68d8deec84aa47625b41c57d7eb305a94703ebc1439c8d71",
+    "verdict": "core",
+    "note": "三种键值对数量、每种样本数均正确，引用定位到物理第 6 页。"
+  },
+  "link": {
+    "sha256": "a82b9cb93193286cd34dcb7c55f20a05e8618180df0c0df8be9fabb26d44dcf5",
+    "verdict": "core",
+    "note": "三种键值对数量、每种样本数均正确，引用定位到物理第 6 页。"
+  },
+  "versions": {
+    "sqlite-py-default": "逐字命中指定线索。旧版默认行为仍有一项缺少直接支持。",
+    "pandas-cow": "只命中三条指定线索中的一条，新版行为对照仍有一行需复核。",
+    "go-loop": "必要线索均命中，仍按应用实际产出的部分完成状态报告。"
+  }
+}

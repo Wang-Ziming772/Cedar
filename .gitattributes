@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.ps1 text eol=crlf
+# Fixed question and annotation hashes must survive a Windows checkout.
+evals/papers/cases.jsonl text eol=lf
+evals/papers/manifest.json text eol=lf
+evals/papers/demo-cells.json text eol=lf
+evals/papers/extension.json text eol=lf
+evals/papers/results/* text eol=lf
+evals/papers/report_template.html text eol=lf

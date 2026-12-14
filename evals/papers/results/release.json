@@ -1,0 +1,25 @@
+{
+  "description": "Frozen Cedar 2.0.0-rc.2 public benchmark receipts only. Separate from source distribution checksums.",
+  "results_sha256": {
+    "claim-controls.json": "42d311023ce5dfc5d464b10b53bbf408c2fa085f7904151b9a8c57907d6e73d6",
+    "comparison.json": "8195264ab0fb091cf295722ad53c61fa4b9c4749a7240a54705c5c632825f8df",
+    "extension.json": "7b1b2407797c82a41c1dd30947cb99730192ce57f8701fb0ba52c937bbbc6b16",
+    "follow.json": "d81f306c671951f7c11a1fc69ae4416e3fdabf96a7b4b34924b227ab8dec6a6b",
+    "frozen.json": "99f43a514629cf97bb81e8d43198e588869fd90d01c8e1987e89c42c1fb4d1a1",
+    "index.html": "9f7dd339c55d4a7ac4add73666487a9b5a31945be3abf49507484f7f02f54d30",
+    "layout-retrieval-traces.jsonl": "d36b385624b17402ae4c10daa6c4fa1c0e2be4a44dc19476bde02ec86d15b66a",
+    "layout-retrieval.csv": "d891271cc6d36e961a8239160c0614c3ba56902056d897d116dd456457d97a78",
+    "layout-retrieval.json": "d6dc3036810ba6688ef6036fea48d643ffa0d19cec4ee61d8786e07635a25654",
+    "layout.json": "df83126256299109e164c7300b3a5f64c803ca541f7a423a0050ba8a06a35851",
+    "link.json": "9d75e435a520c0dfb7a0b82d04a6fc1401365c68a4328ba1e3cb1f3b02f4a322",
+    "measurements.csv": "4ed6ab59dd468b99ce9ff169a7a358b93cb879f1cbec7d7ab4fd3901d32524c4",
+    "quotes.json": "76147815a079f5003261298e4e623cd5fc3e02822a12c99234a3f92e4afecdcc",
+    "replay.json": "09055ddd2796fddc1cb1b9b9677698a716ac57927d3736bae44a071e54a1dc1c",
+    "retrieval-traces.jsonl": "0dd0f76d4adefb03d3556d9df84b87c47e935ecd1608a63296a2773a5f677511",
+    "retrieval.csv": "2fb782acf5eef1603db7d92ae7f33a8e84696aff762d18003021dd0c68bff2a7",
+    "retrieval.json": "474d3e63b7fbd1740f4754a8ae383d657e0201d37ddb484371a6c6dc3ebc0ab2",
+    "review.json": "07cc0b830e55487a340bb0759c4eb294028c442175c2bb281ced033d9cbead9a",
+    "search.json": "30fde04585c9a29196f81e0b001e4af28f552284880e382d5c1eb71e7fc0c2a3",
+    "versions.json": "88f1ca47222d4df97b3df0bfb0212c532b489ff8d5abef739b16a389bc51be5a"
+  }
+}

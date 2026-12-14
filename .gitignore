@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment
+.env
+!.env.example
+
+# Data
+data/
+WebView2/
+.cedar-linked-workspace
+.cedar-setup-pending
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+htmlcov/
+.coverage
+coverage.xml
+
+# Playwright
+playwright-report/
+test-results/
+
+# MyPy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+.gstack/
+.worktrees/
+tmp/launcher-tests/
+
+# Native runtime downloads and local build/test caches
+.qdrant-initialized
+tmp/
+tools/qdrant/
+tools/qdrant.zip
+node_modules/
+.pytest_cache/
+.uv-cache/
+.env.*
+!.env.example
+*.log
+*.db
+*.db-*
+*.sqlite*
+*.pem
+*.key
+*.pfx
+*.kdbx
+*.safetensors
+*.gguf
+*.pt
+*.onnx
+*.bin
+*.bak
+*.zip
+*.exe
+*.dll
+/models/
+weights/
+checkpoints/
+uploads/
+credentials*.json
+.npmrc
+*.local
+*.local.*
+runtime/
+tools/
+playwright/.auth/

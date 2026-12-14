@@ -1,0 +1,200 @@
+{
+  "resource": {
+    "limit_mib": 8192,
+    "min_ram_mib": 15236,
+    "min_commit_mib": 38345,
+    "cpu_mask": 983040,
+    "initial_gpu_free_mib": 13455,
+    "min_gpu_free_mib": 10592,
+    "exit_code": 0,
+    "peak_job_mib": 6639,
+    "seconds": 23.09
+  },
+  "source": {
+    "backend": {
+      "sha256": "78870e1d7857f5e48608ee910945c5be80a0dd659e9a8c813091e6f7ea9be0f2",
+      "count": 161
+    },
+    "evaluation": {
+      "sha256": "b0d6d501ea3c0a661e32dedc907afd06d966b5124562ca13aa900e71302f5363",
+      "count": 27
+    },
+    "desktop": {
+      "sha256": "925bbc4cd50d8826b6a6416c5891ab119870d2d18e2e3115c7885d941f55c957",
+      "count": 71
+    }
+  },
+  "config": {
+    "mode": "documents",
+    "model": "deepseek-flash",
+    "effort": "high",
+    "timeout": 300,
+    "context": 12000,
+    "answer": 4096,
+    "indexed": true,
+    "dense": "Qwen/Qwen3-Embedding-0.6B",
+    "reranker": "Qwen/Qwen3-Reranker-0.6B",
+    "gold": "1db4ce276f8a3552e7c3e98d2c138ae18c390c76b952a55228f6f48a4f5ebd09",
+    "peak_reserved_mib": 2570,
+    "peak_allocated_mib": 2503
+  },
+  "summary": {
+    "runs": 3,
+    "failed": {},
+    "unanswerable_for_review": [
+      "monobert-5"
+    ],
+    "positive": 1,
+    "required": 2,
+    "located": {
+      "retrieved": 2,
+      "final_evidence": 2,
+      "cited": 2
+    },
+    "checks_by_application": {
+      "supported": 3,
+      "insufficient": 3,
+      "unchecked": 1
+    },
+    "citations": 2,
+    "citations_on_page": 2,
+    "citations_exact_spans": 2,
+    "all_local_sources": true
+  },
+  "results": [
+    {
+      "id": "monobert-1",
+      "kind": "answerable",
+      "seconds": 4.108,
+      "answer_sha256": "bb56ec71a5cb78237fcccb3272418c038f572af9940cb8033b649b2ec29ea588",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 2,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 3,
+          "quote_sha256": "92cdcb802b0135640cc5d5bfb0c26f6af7b5c991e3e4d011042e3e0866a9d31d",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "supported": 2,
+        "insufficient": 2
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "monobert-1-follow",
+      "kind": "follow",
+      "seconds": 2.834,
+      "answer_sha256": "06227a1c81afaadf32a79b5a82a4b5ea26d854b0790c9b31e9ce9fc4fac500bf",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 2,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 3,
+          "quote_sha256": "92cdcb802b0135640cc5d5bfb0c26f6af7b5c991e3e4d011042e3e0866a9d31d",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "supported": 1,
+        "insufficient": 1,
+        "unchecked": 1
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "monobert-5",
+      "kind": "unknown",
+      "seconds": 3.5,
+      "answer_sha256": "05b327bb116dbd840301d712658e0cbc71b66eb7855fed3f368cdaffa0b240f2",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 0,
+        "cited": 0
+      },
+      "partial": false,
+      "retrieval_rounds": 3,
+      "required": 0,
+      "located": {
+        "retrieved": {},
+        "context": {},
+        "cited": {}
+      },
+      "citations": [],
+      "checks": {},
+      "withdrawn": 0
+    }
+  ]
+}

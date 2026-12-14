@@ -1,0 +1,425 @@
+# Official source pairs for development and held-out migration evaluations.
+[families.sqlite_python]
+split = "development"
+old = "https://docs.python.org/3.11/library/sqlite3.html"
+new = "https://docs.python.org/3.12/library/sqlite3.html"
+official = "https://docs.python.org/3.12/whatsnew/3.12.html#sqlite3"
+versions = ["3.11", "3.12"]
+
+[families.pathlib]
+split = "development"
+old = "https://docs.python.org/3.11/library/pathlib.html"
+new = "https://docs.python.org/3.12/library/pathlib.html"
+versions = ["3.11", "3.12"]
+
+[families.argparse]
+split = "development"
+old = "https://docs.python.org/3.12/library/argparse.html"
+new = "https://docs.python.org/3.13/library/argparse.html"
+versions = ["3.12", "3.13"]
+
+[families.django]
+split = "development"
+old = "https://docs.djangoproject.com/en/4.2/releases/4.2/"
+new = "https://docs.djangoproject.com/en/5.2/releases/5.0/"
+versions = ["4.2", "5.0"]
+
+[families.numpy]
+split = "development"
+old = "https://numpy.org/doc/1.26/release/1.26.0-notes.html"
+new = "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
+versions = ["1.26", "2.0"]
+
+[families.pandas]
+split = "development"
+old = "https://pandas.pydata.org/docs/whatsnew/v2.2.0.html"
+new = "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html"
+versions = ["2.2.0", "3.0.0"]
+
+[families.go]
+split = "blind"
+old = "https://go.dev/doc/go1.21"
+new = "https://go.dev/doc/go1.22"
+versions = ["1.21", "1.22"]
+
+[families.rust]
+split = "blind"
+old = "https://doc.rust-lang.org/1.84.0/releases.html#version-1840-2025-01-09"
+new = "https://doc.rust-lang.org/1.85.0/releases.html#version-1850-2025-02-20"
+versions = ["1.84.0", "1.85.0"]
+
+[families.sqlite]
+split = "blind"
+old = "https://sqlite.org/releaselog/3_45_0.html"
+new = "https://sqlite.org/releaselog/3_46_0.html"
+versions = ["3.45.0", "3.46.0"]
+
+[families.tidb]
+split = "blind"
+old = "https://docs.pingcap.com/zh/tidb/stable/release-8.4.0/"
+new = "https://docs.pingcap.com/zh/tidb/stable/release-8.5.0/"
+versions = ["8.4.0", "8.5.0"]
+
+# Assertions use role|source text locator|status|author's factual proposition.
+# An unverified assertion is a question the frozen source packet cannot settle.
+[[cases]]
+id = "sqlite-py-default"
+family = "sqlite_python"
+language = "zh"
+representative = true
+goal = "升级 Python 3.12 后，sqlite3.connect 的默认事务行为是否已经改了？参数什么时候引入、默认何时改？"
+gold = [
+ "old|isolation_level|supported|3.11 的 connect 签名里没有 autocommit 参数，事务行为由 isolation_level 控制。",
+ "new|LEGACY_TRANSACTION_CONTROL|conflict|3.12 的默认值已经变为 False。这与 3.12 手册记录的 LEGACY_TRANSACTION_CONTROL 相冲突。",
+ "official|autocommit|supported|3.12 引入 connect 的 autocommit 参数与 Connection.autocommit 属性。",
+ "new|future Python release|unverified|3.12 手册预告默认会变为 False，但材料未给出确切版本。",
+]
+
+[[cases]]
+id = "sqlite-py-modes"
+family = "sqlite_python"
+language = "en"
+goal = "Compare the transaction APIs and semantics. When do commit() and rollback() have no effect, and what does in_transaction expose?"
+gold = [
+ "new|PEP 249|supported|autocommit=False enables PEP 249 transaction control.",
+ "new|SQLite’s autocommit mode|supported|When autocommit=True, SQLite autocommit is enabled and commit() and rollback() have no effect.",
+ "new|in_transaction|supported|in_transaction exposes the low-level SQLite state.",
+]
+
+[[cases]]
+id = "sqlite-py-load"
+family = "sqlite_python"
+language = "en"
+goal = "Assess loading SQLite extensions while upgrading Python from 3.11 to 3.12. Can a named entry point be specified? Are all builds guaranteed to support extensions?"
+gold = [
+ "official|entrypoint|supported|Python 3.12 adds a keyword-only entrypoint parameter to Connection.load_extension.",
+ "new|entry point name of its own|supported|When entrypoint is omitted, SQLite derives the entry point itself.",
+ "new|loadable extension support|conflict|All Python builds support loadable extensions by default. The module can be built without support.",
+]
+
+[[cases]]
+id = "path-walk"
+family = "pathlib"
+language = "en"
+goal = "Can our 3.12 port use Path.walk? Check default direction and treatment of symlinks and errors."
+gold = [
+ "new|Path.walk|supported|Path.walk was added in Python 3.12.",
+ "new|top_down|supported|Walking is top-down by default.",
+ "new|follow_symlinks|supported|Without explicit opt-in it does not follow directory symlinks.",
+ "new|on_error|supported|Unless on_error is supplied, os.scandir errors are ignored.",
+]
+
+[[cases]]
+id = "path-relative"
+family = "pathlib"
+language = "zh"
+goal = "Path.relative_to 在 3.12 能否向上回退？旧代码传多个参数、路径锚点不一致会怎样？"
+gold = [
+ "new|walk_up|supported|3.12 新增 walk_up，显式启用后结果可以含 ..。",
+ "new|different drives|supported|路径驱动器不同时仍会出现 ValueError。",
+ "new|additional arguments|supported|旧的多个位置参数形式在 3.12 被标记为弃用。",
+]
+
+[[cases]]
+id = "path-symlinks"
+family = "pathlib"
+language = "en"
+goal = "Are the link-following options of exists and stat identical across 3.11 and 3.12? Which old method already operated on the link?"
+gold = [
+ "new|Path.exists|supported|Path.exists gained follow_symlinks in 3.12.",
+ "old|Path.stat|supported|Path.stat already took follow_symlinks in 3.11.",
+ "new|Path.lstat|supported|Path.lstat returns information about the link rather than its target.",
+]
+
+[[cases]]
+id = "arg-deprecated"
+family = "argparse"
+language = "zh"
+goal = "3.13 中怎样标记旧子命令和选项？用户还能调用吗，行为有何变化？"
+gold = [
+ "new|deprecated|supported|3.13 的 add_parser 支持 deprecated 参数。",
+ "new|deprecated|supported|仍可调用弃用的子命令，触发警告。",
+ "new|add_argument|supported|3.13 的 add_argument 也支持 deprecated 参数，旧选项仍由解析器接受。",
+]
+
+[[cases]]
+id = "arg-prog"
+family = "argparse"
+language = "en"
+goal = "Compare how argparse constructs the program name in 3.12 and 3.13. Is the new 3.14 __main__ behavior already guaranteed?"
+gold = [
+ "old|sys.argv[0]|supported|The 3.12 default program name is based on the basename of sys.argv[0].",
+ "new|sys.argv[0]|supported|The 3.13 docs still describe the basename of sys.argv[0].",
+ "new|prog|unverified|The selected 3.13 material does not establish the behavior of a later 3.14 release.",
+]
+
+[[cases]]
+id = "arg-actions"
+family = "argparse"
+language = "en"
+goal = "Review BooleanOptionalAction on Python 3.13, including what options it creates and whether adding it requires a dedicated environment flag."
+gold = [
+ "new|BooleanOptionalAction|supported|BooleanOptionalAction remains available in 3.13.",
+ "new|--no-foo|supported|The action creates a positive and a negative flag, e.g. --foo and --no-foo.",
+ "new|Added in version 3.9|conflict|BooleanOptionalAction itself is new in 3.13. The source records introduction in 3.9.",
+]
+
+[[cases]]
+id = "django-defaults"
+family = "django"
+language = "en"
+representative = true
+goal = "Which Django 5.0 model features move default and generated values into the database? Compare with 4.2, and check the source of the values."
+gold = [
+ "new|Field.db_default|supported|Field.db_default is a new database-computed default parameter in 5.0.",
+ "new|GeneratedField|supported|GeneratedField lets the database compute values from other fields.",
+ "new|db_default=Now()|supported|A database function such as Now() can be the computed default.",
+]
+
+[[cases]]
+id = "django-admin"
+family = "django"
+language = "zh"
+goal = "Django 5.0 后台列表筛选可以展示计数了吗？计数怎样变化、项目可否控制？"
+gold = [
+ "new|Facet filters in the admin|supported|Django 5.0 的后台筛选可显示分面计数。",
+ "new|show_facets|supported|ModelAdmin.show_facets 控制分面行为。",
+ "new|applied filters|supported|计数会随已经选中的筛选条件更新。",
+]
+
+[[cases]]
+id = "django-py"
+family = "django"
+language = "en"
+goal = "Is Django 5.0 safe to install on our Python 3.8 and 3.9 fleets? Compare the supported ranges and the upgrade floor."
+gold = [
+ "old|Python compatibility|supported|Django 4.2 supports Python 3.8 and 3.9.",
+ "new|Python compatibility|conflict|Django 5.0 still supports Python 3.8 or 3.9. Its documented floor is 3.10.",
+ "new|latest release|supported|The release notes recommend the latest release of each supported Python series.",
+]
+
+[[cases]]
+id = "numpy-promote"
+family = "numpy"
+language = "en"
+goal = "Which scalar promotion results change between NumPy 1.26 and 2.0, and why may code need explicit casts?"
+gold = [
+ "new|NEP 50|supported|NumPy 2.0's promotion preserves scalar precision more consistently.",
+ "new|np.float32(3)|supported|np.float32(3) + 3. becomes float32 instead of float64.",
+ "new|np.float64(3)|supported|An explicitly float64 scalar combined with a float32 array can promote to float64.",
+]
+
+[[cases]]
+id = "numpy-int"
+family = "numpy"
+language = "zh"
+goal = "64 位 Windows 上 NumPy 2.0 默认整数类型改变了吗？C 扩展仍符合 1.x 二进制兼容吗？"
+gold = [
+ "new|Windows default integer|supported|NumPy 2.0 的 64 位 Windows 默认整数从 32 位改为 64 位。",
+ "new|np.intp|supported|默认整数现在等同于 np.intp。",
+ "new|binary compatibility|conflict|NumPy 1.x 编译二进制可原样依赖其 C API 运行。2.0 存在 ABI 不兼容。",
+]
+
+[[cases]]
+id = "numpy-names"
+family = "numpy"
+language = "en"
+goal = "What should our package do about np.float_, np.complex_ and np.trapz when supporting NumPy 2.0?"
+gold = [
+ "new|float_|supported|Replace np.float_ with np.float64.",
+ "new|complex_|supported|Replace np.complex_ with np.complex128.",
+ "new|trapz|supported|The migration guide points to np.trapezoid or a SciPy integration function.",
+]
+
+[[cases]]
+id = "pandas-cow"
+family = "pandas"
+language = "en"
+representative = true
+goal = "How does Copy-on-Write change behavior for chained assignment and modifications to an intermediate selection in pandas 3.0?"
+gold = [
+ "old|Copy-on-Write|supported|The 2.2 release notes prepare users for the semantic change and offer a warning mode.",
+ "new|Copy-on-Write|supported|Copy-on-Write semantics apply in pandas 3.0.",
+ "new|chained assignment|conflict|Chained assignment remains a supported way to modify the original object in 3.0.",
+]
+
+[[cases]]
+id = "pandas-string"
+family = "pandas"
+language = "zh"
+goal = "pandas 3.0 推断文本列时，默认 dtype、缺失值和 PyArrow 依赖有什么变化？"
+gold = [
+ "new|Dedicated string data type|supported|字符串列默认推断为专用 str dtype 而不是 object。",
+ "new|NaN|supported|默认字符串 dtype 用 NaN 表示缺失。",
+ "new|PyArrow|conflict|推断字符串 dtype 必须安装 PyArrow。未安装时有回退实现。",
+]
+
+[[cases]]
+id = "pandas-expand"
+family = "pandas"
+language = "en"
+goal = "Reconcile old 2.2 notices and 3.0 removals for offset aliases and warn the migration owner when an old alias breaks."
+gold = [
+ "old|offsets|supported|2.2 deprecates a set of end-of-period frequency aliases.",
+ "new|ME|supported|Use ME instead of M for the affected month-end offset alias.",
+ "new|QE|supported|Use QE instead of Q for the affected quarter-end offset alias.",
+]
+
+[[cases]]
+id = "go-loop"
+family = "go"
+language = "en"
+representative = true
+goal = "Does Go 1.22 change for-loop closure behavior, support integer range, or ship range over functions as stable? Include the migration boundary."
+gold = [
+ "new|created once|supported|Before the change, loop-declared variables were updated on each iteration.",
+ "new|new variables|supported|Go 1.22 creates fresh loop-declared variables each iteration.",
+ "new|range over integers|supported|Go 1.22 supports ranging over integers.",
+ "new|preview|conflict|Range over functions is generally enabled in 1.22. It is an opt-in preview.",
+ "new|GOEXPERIMENT=rangefunc|supported|Set GOEXPERIMENT=rangefunc to try the preview.",
+]
+
+[[cases]]
+id = "go-rand"
+family = "go"
+language = "en"
+goal = "We plan to migrate Go's random generator calls. Compare supported read APIs, naming, seeding, and the promised migration tooling."
+gold = [
+ "new|was not carried forward|supported|The v2 package omits Read, which remains available in math/rand.",
+ "new|IntN|supported|Use IntN instead of Intn when porting a call to v2.",
+ "new|unconditionally randomly seeded|supported|Top-level v2 calls use an unconditionally randomly seeded generator.",
+ "new|Source64|supported|The v2 Source uses only Uint64 and has no separate Source64 interface.",
+ "new|migration tool|unverified|The exact release of the promised API migration tool is not guaranteed by the selected material.",
+]
+
+[[cases]]
+id = "go-routing"
+family = "go"
+language = "zh"
+goal = "审阅 Go 1.22 ServeMux：按方法匹配、路径变量、尾斜杠和注册顺序分别怎么处理？"
+gold = [
+ "new|POST /items/create|supported|路由可用方法限制匹配，例如 POST。",
+ "new|HEAD|supported|GET 方法模式也匹配 HEAD。",
+ "new|Request.PathValue|supported|Request.PathValue 读取路径通配符的匹配值。",
+ "new|{$}|supported|用模式后缀 {$} 精确匹配含尾斜杠的路径。",
+ "new|two patterns overlap|conflict|重叠路由按注册顺序决定。更具体的模式优先，无法分出优先级的重叠视为冲突。",
+]
+
+[[cases]]
+id = "rust-edition"
+family = "rust"
+language = "en"
+representative = true
+goal = "Prepare the Rust 1.85 language migration. Which edition and async features were stabilized and which compiler changes affect existing projects?"
+gold = [
+ "new|2024 Edition|supported|Rust 1.85 stabilizes the 2024 Edition.",
+ "new|async closures|supported|Rust 1.85 stabilizes async closures.",
+ "new|AsyncFn|conflict|AsyncFn traits enter the prelude only in Edition 2024. The release states all editions.",
+ "new|diagnostic::do_not_recommend|supported|Rust 1.85 stabilizes diagnostic::do_not_recommend.",
+ "new|-Zpolymorphize|supported|The unstable -Zpolymorphize flag is removed.",
+]
+
+[[cases]]
+id = "rust-applied"
+family = "rust"
+language = "en"
+goal = "Which APIs can our crate use on its new 1.85 MSRV? Check midpoint, noop wakers, tuple iterator implementations, const swap, and const hashing construction."
+gold = [
+ "new|midpoint|supported|Floating-point midpoint becomes stable in 1.85.",
+ "new|Waker::noop|supported|Waker::noop becomes stable in 1.85.",
+ "new|arity 1 through 12|supported|Tuple Extend and FromIterator cover arities 1 through 12.",
+ "new|mem::swap|supported|mem::swap is stable in const contexts in 1.85.",
+ "new|HashMap::with_hasher|supported|HashMap::with_hasher is stable in const contexts in 1.85.",
+]
+
+[[cases]]
+id = "rust-platform"
+family = "rust"
+language = "zh"
+goal = "从 1.84 升到 1.85，梳理 Windows home_dir、嵌入式 FFI、Solaris、musl PowerPC 和跨 crate 宏的兼容性影响。"
+gold = [
+ "new|std::env::home_dir()|supported|Windows 的 home_dir 忽略非标准 HOME 环境变量。",
+ "new|c_char|supported|多种 Tier 2/3 目标将 c_char 符号性改得更接近平台 C 的 char。",
+ "new|Solaris baseline|supported|两个 Solaris 目标基线提高到 11.4。",
+ "new|powerpc64le-unknown-linux-musl|supported|该目标提升到有宿主工具的 Tier 2。",
+ "new|nested|supported|外部 crate 内嵌 macro_rules 的内容按外部 crate 的 edition 构建。",
+]
+
+[[cases]]
+id = "sqlite-optimize"
+family = "sqlite"
+language = "en"
+goal = "Audit SQLite 3.46 query-planning and PRAGMA optimize changes. Which effects are automatic and when should callers use the new bitmask?"
+gold = [
+ "new|temporary analysis limit|supported|PRAGMA optimize automatically applies a temporary analysis limit.",
+ "new|0x10000|supported|0x10000 asks it to consider all tables.",
+ "new|sqlite_stat1|supported|It reanalyzes tables missing sqlite_stat1 entries.",
+ "new|count(DISTINCT|supported|The planner can use an index for count(DISTINCT col) even when the index records are not smaller.",
+ "new|uncorrelated subqueries|supported|WHERE push-down can apply to terms containing uncorrelated subqueries.",
+]
+
+[[cases]]
+id = "sqlite-scalar"
+family = "sqlite"
+language = "zh"
+goal = "升级 SQLite 3.46 时，SQL 日期格式、日期歧义和数值字面量有哪些变化？"
+gold = [
+ "new|%G|supported|strftime 新增 %G 和 %g。",
+ "new|%U|supported|strftime 也新增 %U 和 %V。",
+ "new|ceiling|supported|ceiling 与 floor 修饰符控制月或年移位造成的日期歧义。",
+ "new|no-ops|supported|SQLite 已知时间位于目标时区时，utc/localtime 修饰不再重复转换。",
+ "new|underscore|supported|允许在数值字面量数字间使用下划线。",
+]
+
+[[cases]]
+id = "sqlite-json"
+family = "sqlite"
+language = "en"
+goal = "Which SQLite 3.45 JSON changes must remain supported when adopting 3.46? Check JSONB, pretty printing, JSON5 and integer-looking string keys."
+gold = [
+ "old|JSONB|supported|SQLite 3.45 introduces binary JSONB storage and processing.",
+ "new|json_pretty()|supported|SQLite 3.46 adds json_pretty().",
+ "new|ASCII control characters|supported|JSON5 strings can contain ASCII control characters.",
+ "new|looks like an integer|conflict|The right-hand string operand of -> or ->> is converted into an index if it looks like an integer. 3.46 treats it as a string.",
+ "new|DEFAULT value|supported|3.46 permits large hexadecimal literals as column defaults.",
+]
+
+[[cases]]
+id = "tidb-ddl"
+family = "tidb"
+language = "zh"
+representative = true
+goal = "8.4 升 8.5，在线 ADD INDEX 资源控制、会话变量及加速建表默认值怎么变？"
+gold = [
+ "new|ADMIN ALTER DDL JOBS|supported|8.5 引入在线修改单个 DDL 任务的 ADMIN ALTER DDL JOBS。",
+ "new|THREAD = 8|supported|THREAD 调整 tidb_ddl_reorg_worker_cnt。",
+ "new|BATCH_SIZE = 256|supported|BATCH_SIZE 调整 tidb_ddl_reorg_batch_size。",
+ "new|200MiB|supported|最大写入速度可用 200MiB 设置，限制适用于每个 TiKV 节点。",
+ "new|tidb_enable_fast_create_table|supported|加速建表变量在 8.5 默认从 OFF 改为 ON。",
+]
+
+[[cases]]
+id = "tidb-compat"
+family = "tidb"
+language = "zh"
+goal = "升级至 TiDB 8.5.0 前，核对外键、非严格模式写 NULL、备份校验、Raft 队列和 CentOS 支持。"
+gold = [
+ "new|外键成为正式功能|supported|8.5.0 的外键功能成为 GA。",
+ "new|非严格模式|supported|非严格模式给非 NULL 列插入 NULL 会报错。",
+ "new|--checksum|supported|BR 全量备份校验和默认从 true 改为 false。",
+ "new|raft-client-queue-size|supported|TiKV Raft 队列默认从 8192 改为 16384。",
+ "new|CentOS Linux 7|conflict|8.5.0 恢复 CentOS 7 支持。恢复发生在 8.5.1。",
+]
+
+[[cases]]
+id = "tidb-lifecycle"
+family = "tidb"
+language = "zh"
+goal = "对 8.5.0 的发布与未来计划做变更核对：Binlog、Lightning 冲突检测、裁剪模式和备份加密分别是什么阶段？"
+gold = [
+ "new|TiDB Binlog|supported|TiDB Binlog 在 8.4.0 已移除。",
+ "new|PITR|supported|增量同步应迁往 TiCDC，按时间点恢复应迁往 PITR。",
+ "new|duplicate-resolution|unverified|选定材料没有给出 duplicate-resolution 的确切移除版本。",
+ "new|tidb_partition_prune_mode|supported|8.5.0 用该变量选择 static 或 static-only 会出现警告。",
+ "new|日志备份数据加密|supported|客户端快照和日志备份数据加密均在 8.5.0 成为 GA。",
+]

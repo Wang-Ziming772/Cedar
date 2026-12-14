@@ -1,0 +1,2194 @@
+{
+  "run": {
+    "gold": "1db4ce276f8a3552e7c3e98d2c138ae18c390c76b952a55228f6f48a4f5ebd09",
+    "full": true,
+    "scope": "one specified document, raw query, no LLM grading",
+    "target_cases": [
+      "monobert-1",
+      "monobert-2",
+      "monobert-3",
+      "monobert-4",
+      "monobert-5",
+      "monot5-1",
+      "monot5-2",
+      "monot5-3",
+      "monot5-4",
+      "monot5-5",
+      "colbert-1",
+      "colbert-2",
+      "colbert-3",
+      "colbert-4",
+      "colbert-5",
+      "dpr-1",
+      "dpr-2",
+      "dpr-3",
+      "dpr-4",
+      "dpr-5",
+      "m3-1",
+      "m3-2",
+      "m3-3",
+      "m3-4",
+      "m3-5",
+      "ance-1",
+      "ance-2",
+      "ance-3",
+      "ance-4",
+      "ance-5",
+      "realm-1",
+      "realm-2",
+      "realm-3",
+      "realm-4",
+      "realm-5",
+      "rag-1",
+      "rag-2",
+      "rag-3",
+      "rag-4",
+      "rag-5",
+      "hyde-1",
+      "hyde-2",
+      "hyde-3",
+      "hyde-4",
+      "hyde-5",
+      "contriever-1",
+      "contriever-2",
+      "contriever-3",
+      "contriever-4",
+      "contriever-5"
+    ],
+    "missing": [],
+    "index_seconds": 14.25,
+    "candidate_limit": 24,
+    "cutoffs": {
+      "fts5_pool": 12,
+      "dense_pool": 12,
+      "pool": 24,
+      "fts5": 8,
+      "dense": 8,
+      "raw_rrf": 8,
+      "rrf": 8,
+      "reranked": 8,
+      "legacy_cap4": 4,
+      "selected8": 8,
+      "with_neighbors": 9
+    },
+    "chunks": {
+      "monobert": 22,
+      "monot5": 48,
+      "colbert": 92,
+      "dpr": 85,
+      "m3": 107,
+      "ance": 93,
+      "realm": 78,
+      "rag": 109,
+      "hyde": 63,
+      "contriever": 119
+    },
+    "duration": 31.11,
+    "settings": {
+      "chunk_size": 800,
+      "chunk_overlap": 120,
+      "retrieval_top_k": 12,
+      "retrieval_rrf_k": 60,
+      "rerank_top_n": 8,
+      "reranker_batch_size": 2,
+      "embedding_batch_size": 4,
+      "embedding_model": "Qwen/Qwen3-Embedding-0.6B",
+      "reranker_model": "Qwen/Qwen3-Reranker-0.6B",
+      "embedding_dimension": 1024
+    },
+    "results": {
+      "dev": {
+        "metrics": {
+          "dense": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 128,
+            "hit_count": 15,
+            "hit_rate": 0.9375,
+            "mrr": 0.73177,
+            "all_groups": 13,
+            "covered": 32,
+            "anchors": 37,
+            "coverage": 0.86486
+          },
+          "dense_pool": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 192,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.73872,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "fts5": {
+            "positive": 16,
+            "page_hit_count": 12,
+            "hits_examined": 98,
+            "hit_count": 11,
+            "hit_rate": 0.6875,
+            "mrr": 0.6875,
+            "all_groups": 11,
+            "covered": 26,
+            "anchors": 37,
+            "coverage": 0.7027
+          },
+          "fts5_pool": {
+            "positive": 16,
+            "page_hit_count": 13,
+            "hits_examined": 144,
+            "hit_count": 13,
+            "hit_rate": 0.8125,
+            "mrr": 0.69965,
+            "all_groups": 12,
+            "covered": 29,
+            "anchors": 37,
+            "coverage": 0.78378
+          },
+          "legacy_cap4": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 64,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.86458,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "pool": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 246,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.78646,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "raw_rrf": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 128,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.78646,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "reranked": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 128,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.86458,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "rrf": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 128,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.78646,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "selected8": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 128,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.86458,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          },
+          "with_neighbors": {
+            "positive": 16,
+            "page_hit_count": 16,
+            "hits_examined": 144,
+            "hit_count": 16,
+            "hit_rate": 1.0,
+            "mrr": 0.86458,
+            "all_groups": 15,
+            "covered": 36,
+            "anchors": 37,
+            "coverage": 0.97297
+          }
+        },
+        "latency_ms": {
+          "context_controls": {
+            "n": 20,
+            "p50": 10.17,
+            "p95": 10.9
+          },
+          "dense": {
+            "n": 20,
+            "p50": 47.26,
+            "p95": 48.17
+          },
+          "fts5": {
+            "n": 20,
+            "p50": 2.43,
+            "p95": 6.4
+          },
+          "fusion": {
+            "n": 20,
+            "p50": 0.06,
+            "p95": 0.07
+          },
+          "rerank": {
+            "n": 20,
+            "p50": 224.5,
+            "p95": 322.87
+          }
+        },
+        "failed": [],
+        "transitions": {
+          "rrf_to_reranked": {
+            "gained": [],
+            "lost": [],
+            "improved": [
+              "monobert-1",
+              "colbert-2",
+              "colbert-3",
+              "colbert-4",
+              "dpr-3"
+            ],
+            "worse": [
+              "monobert-4",
+              "monot5-3",
+              "colbert-1"
+            ]
+          },
+          "legacy_cap4_to_selected8": {
+            "gained": [],
+            "lost": [],
+            "improved": [],
+            "worse": []
+          },
+          "selected8_to_with_neighbors": {
+            "gained": [],
+            "lost": [],
+            "improved": [],
+            "worse": []
+          }
+        },
+        "changes": {
+          "gained": [],
+          "lost": [],
+          "improved": [
+            "monobert-1",
+            "colbert-2",
+            "colbert-3",
+            "colbert-4",
+            "dpr-3"
+          ],
+          "worse": [
+            "monobert-4",
+            "monot5-3",
+            "colbert-1"
+          ]
+        }
+      },
+      "holdout": {
+        "metrics": {
+          "dense": {
+            "positive": 24,
+            "page_hit_count": 22,
+            "hits_examined": 192,
+            "hit_count": 20,
+            "hit_rate": 0.83333,
+            "mrr": 0.51493,
+            "all_groups": 17,
+            "covered": 51,
+            "anchors": 64,
+            "coverage": 0.79688
+          },
+          "dense_pool": {
+            "positive": 24,
+            "page_hit_count": 23,
+            "hits_examined": 288,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.52326,
+            "all_groups": 19,
+            "covered": 54,
+            "anchors": 64,
+            "coverage": 0.84375
+          },
+          "fts5": {
+            "positive": 24,
+            "page_hit_count": 18,
+            "hits_examined": 169,
+            "hit_count": 17,
+            "hit_rate": 0.70833,
+            "mrr": 0.45938,
+            "all_groups": 15,
+            "covered": 45,
+            "anchors": 64,
+            "coverage": 0.70312
+          },
+          "fts5_pool": {
+            "positive": 24,
+            "page_hit_count": 20,
+            "hits_examined": 253,
+            "hit_count": 20,
+            "hit_rate": 0.83333,
+            "mrr": 0.47095,
+            "all_groups": 18,
+            "covered": 51,
+            "anchors": 64,
+            "coverage": 0.79688
+          },
+          "legacy_cap4": {
+            "positive": 24,
+            "page_hit_count": 21,
+            "hits_examined": 96,
+            "hit_count": 21,
+            "hit_rate": 0.875,
+            "mrr": 0.77083,
+            "all_groups": 16,
+            "covered": 50,
+            "anchors": 64,
+            "coverage": 0.78125
+          },
+          "pool": {
+            "positive": 24,
+            "page_hit_count": 23,
+            "hits_examined": 393,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.57257,
+            "all_groups": 21,
+            "covered": 57,
+            "anchors": 64,
+            "coverage": 0.89062
+          },
+          "raw_rrf": {
+            "positive": 24,
+            "page_hit_count": 23,
+            "hits_examined": 192,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.57257,
+            "all_groups": 19,
+            "covered": 55,
+            "anchors": 64,
+            "coverage": 0.85938
+          },
+          "reranked": {
+            "positive": 24,
+            "page_hit_count": 22,
+            "hits_examined": 192,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.77778,
+            "all_groups": 21,
+            "covered": 57,
+            "anchors": 64,
+            "coverage": 0.89062
+          },
+          "rrf": {
+            "positive": 24,
+            "page_hit_count": 23,
+            "hits_examined": 192,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.57257,
+            "all_groups": 19,
+            "covered": 55,
+            "anchors": 64,
+            "coverage": 0.85938
+          },
+          "selected8": {
+            "positive": 24,
+            "page_hit_count": 22,
+            "hits_examined": 192,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.77778,
+            "all_groups": 21,
+            "covered": 57,
+            "anchors": 64,
+            "coverage": 0.89062
+          },
+          "with_neighbors": {
+            "positive": 24,
+            "page_hit_count": 22,
+            "hits_examined": 216,
+            "hit_count": 22,
+            "hit_rate": 0.91667,
+            "mrr": 0.77778,
+            "all_groups": 21,
+            "covered": 58,
+            "anchors": 64,
+            "coverage": 0.90625
+          }
+        },
+        "latency_ms": {
+          "context_controls": {
+            "n": 30,
+            "p50": 10.38,
+            "p95": 11.0
+          },
+          "dense": {
+            "n": 30,
+            "p50": 47.24,
+            "p95": 49.0
+          },
+          "fts5": {
+            "n": 30,
+            "p50": 2.03,
+            "p95": 6.42
+          },
+          "fusion": {
+            "n": 30,
+            "p50": 0.06,
+            "p95": 0.07
+          },
+          "rerank": {
+            "n": 30,
+            "p50": 253.51,
+            "p95": 326.88
+          }
+        },
+        "failed": [],
+        "transitions": {
+          "rrf_to_reranked": {
+            "gained": [],
+            "lost": [],
+            "improved": [
+              "m3-1",
+              "m3-2",
+              "m3-3",
+              "ance-3",
+              "realm-2",
+              "realm-3",
+              "realm-4",
+              "hyde-1",
+              "hyde-2",
+              "contriever-1",
+              "contriever-4"
+            ],
+            "worse": [
+              "realm-1",
+              "hyde-3"
+            ]
+          },
+          "legacy_cap4_to_selected8": {
+            "gained": [
+              "ance-1"
+            ],
+            "lost": [],
+            "improved": [],
+            "worse": []
+          },
+          "selected8_to_with_neighbors": {
+            "gained": [],
+            "lost": [],
+            "improved": [],
+            "worse": []
+          }
+        },
+        "changes": {
+          "gained": [],
+          "lost": [],
+          "improved": [
+            "m3-1",
+            "m3-2",
+            "m3-3",
+            "ance-3",
+            "realm-2",
+            "realm-3",
+            "realm-4",
+            "hyde-1",
+            "hyde-2",
+            "contriever-1",
+            "contriever-4"
+          ],
+          "worse": [
+            "realm-1",
+            "hyde-3"
+          ]
+        }
+      }
+    },
+    "peak_reserved_mib": 3216,
+    "peak_allocated_mib": 3163
+  },
+  "resource": {
+    "limit_mib": 8192,
+    "min_ram_mib": 14834,
+    "min_commit_mib": 37697,
+    "cpu_mask": 983040,
+    "initial_gpu_free_mib": 13320,
+    "min_gpu_free_mib": 9600,
+    "exit_code": 0,
+    "peak_job_mib": 7698,
+    "seconds": 34.89
+  },
+  "source": {
+    "backend": {
+      "sha256": "78870e1d7857f5e48608ee910945c5be80a0dd659e9a8c813091e6f7ea9be0f2",
+      "count": 161
+    },
+    "evaluation": {
+      "sha256": "80b1c9b33687f5f51e31b1f99e7d3d329dddf7515ba213f9aa3b9ee79f72d775",
+      "count": 26
+    },
+    "desktop": {
+      "sha256": "925bbc4cd50d8826b6a6416c5891ab119870d2d18e2e3115c7885d941f55c957",
+      "count": 71
+    }
+  },
+  "attribution": {
+    "dev": {
+      "kept": 36,
+      "not_retrieved": 1
+    },
+    "holdout": {
+      "kept": 57,
+      "not_retrieved": 7,
+      "recovered_by_neighbor": 1
+    }
+  },
+  "questions": {
+    "monobert-1": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "monobert-2": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "monobert-3": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "monobert-4": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "monobert-5": {},
+    "monot5-1": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "monot5-2": {
+      "kept": [
+        0
+      ]
+    },
+    "monot5-3": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "monot5-4": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "monot5-5": {},
+    "colbert-1": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "colbert-2": {
+      "not_retrieved": [
+        0
+      ],
+      "kept": [
+        1
+      ]
+    },
+    "colbert-3": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "colbert-4": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "colbert-5": {},
+    "dpr-1": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "dpr-2": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "dpr-3": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "dpr-4": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "dpr-5": {},
+    "m3-1": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "m3-2": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "m3-3": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "m3-4": {
+      "not_retrieved": [
+        0,
+        3
+      ],
+      "recovered_by_neighbor": [
+        0
+      ],
+      "kept": [
+        1,
+        2
+      ]
+    },
+    "m3-5": {},
+    "ance-1": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "ance-2": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "ance-3": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "ance-4": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "ance-5": {},
+    "realm-1": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "realm-2": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "realm-3": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "realm-4": {
+      "kept": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "realm-5": {},
+    "rag-1": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "rag-2": {
+      "not_retrieved": [
+        0,
+        1
+      ]
+    },
+    "rag-3": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "rag-4": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "rag-5": {},
+    "hyde-1": {
+      "kept": [
+        0,
+        1,
+        2
+      ]
+    },
+    "hyde-2": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "hyde-3": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "hyde-4": {
+      "kept": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "hyde-5": {},
+    "contriever-1": {
+      "kept": [
+        0
+      ]
+    },
+    "contriever-2": {
+      "not_retrieved": [
+        0,
+        1,
+        2
+      ]
+    },
+    "contriever-3": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "contriever-4": {
+      "kept": [
+        0,
+        1
+      ]
+    },
+    "contriever-5": {}
+  },
+  "by_paper": {
+    "monobert": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 18,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 6,
+        "anchors": 8,
+        "coverage": 0.75
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 26,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 6,
+        "anchors": 8,
+        "coverage": 0.75
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 51,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      }
+    },
+    "monot5": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 3,
+        "covered": 7,
+        "anchors": 8,
+        "coverage": 0.875
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 46,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 63,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 8,
+        "anchors": 8,
+        "coverage": 1.0
+      }
+    },
+    "colbert": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.46875,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.46875,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 24,
+        "hit_count": 2,
+        "hit_rate": 0.5,
+        "mrr": 0.5,
+        "all_groups": 2,
+        "covered": 6,
+        "anchors": 10,
+        "coverage": 0.6
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 36,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.52083,
+        "all_groups": 2,
+        "covered": 7,
+        "anchors": 10,
+        "coverage": 0.7
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 67,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      }
+    },
+    "dpr": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 8,
+        "anchors": 11,
+        "coverage": 0.72727
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.61111,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 2,
+        "hits_examined": 24,
+        "hit_count": 2,
+        "hit_rate": 0.5,
+        "mrr": 0.5,
+        "all_groups": 2,
+        "covered": 6,
+        "anchors": 11,
+        "coverage": 0.54545
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 36,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.52778,
+        "all_groups": 3,
+        "covered": 8,
+        "anchors": 11,
+        "coverage": 0.72727
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 65,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.6875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.6875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.6875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.875,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      }
+    },
+    "m3": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.4875,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.4875,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.36458,
+        "all_groups": 2,
+        "covered": 7,
+        "anchors": 11,
+        "coverage": 0.63636
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.39236,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 75,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.52083,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.52083,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.52083,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 1.0,
+        "all_groups": 3,
+        "covered": 10,
+        "anchors": 11,
+        "coverage": 0.90909
+      }
+    },
+    "ance": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.5625,
+        "all_groups": 2,
+        "covered": 7,
+        "anchors": 10,
+        "coverage": 0.7
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.5875,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.70833,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.70833,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 10,
+        "coverage": 0.9
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 16,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 2,
+        "covered": 7,
+        "anchors": 10,
+        "coverage": 0.7
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 64,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.66667,
+        "all_groups": 4,
+        "covered": 10,
+        "anchors": 10,
+        "coverage": 1.0
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.66667,
+        "all_groups": 2,
+        "covered": 8,
+        "anchors": 10,
+        "coverage": 0.8
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.79167,
+        "all_groups": 4,
+        "covered": 10,
+        "anchors": 10,
+        "coverage": 1.0
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.66667,
+        "all_groups": 2,
+        "covered": 8,
+        "anchors": 10,
+        "coverage": 0.8
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.79167,
+        "all_groups": 4,
+        "covered": 10,
+        "anchors": 10,
+        "coverage": 1.0
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.79167,
+        "all_groups": 4,
+        "covered": 10,
+        "anchors": 10,
+        "coverage": 1.0
+      }
+    },
+    "realm": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.28958,
+        "all_groups": 3,
+        "covered": 11,
+        "anchors": 13,
+        "coverage": 0.84615
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.28958,
+        "all_groups": 3,
+        "covered": 11,
+        "anchors": 13,
+        "coverage": 0.84615
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 24,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.625,
+        "all_groups": 3,
+        "covered": 10,
+        "anchors": 13,
+        "coverage": 0.76923
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 36,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.625,
+        "all_groups": 3,
+        "covered": 10,
+        "anchors": 13,
+        "coverage": 0.76923
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.70833,
+        "all_groups": 1,
+        "covered": 9,
+        "anchors": 13,
+        "coverage": 0.69231
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 58,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.55,
+        "all_groups": 4,
+        "covered": 13,
+        "anchors": 13,
+        "coverage": 1.0
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.55,
+        "all_groups": 4,
+        "covered": 13,
+        "anchors": 13,
+        "coverage": 1.0
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.70833,
+        "all_groups": 4,
+        "covered": 13,
+        "anchors": 13,
+        "coverage": 1.0
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.55,
+        "all_groups": 4,
+        "covered": 13,
+        "anchors": 13,
+        "coverage": 1.0
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.70833,
+        "all_groups": 4,
+        "covered": 13,
+        "anchors": 13,
+        "coverage": 1.0
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.70833,
+        "all_groups": 4,
+        "covered": 13,
+        "anchors": 13,
+        "coverage": 1.0
+      }
+    },
+    "rag": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.625,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 48,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.625,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.55,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 48,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.55,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 16,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 77,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 36,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.75,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      }
+    },
+    "hyde": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.625,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.625,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 2,
+        "hits_examined": 24,
+        "hit_count": 2,
+        "hit_rate": 0.5,
+        "mrr": 0.375,
+        "all_groups": 2,
+        "covered": 6,
+        "anchors": 11,
+        "coverage": 0.54545
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 36,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.39583,
+        "all_groups": 3,
+        "covered": 9,
+        "anchors": 11,
+        "coverage": 0.81818
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 16,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 60,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.54167,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.54167,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.54167,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 36,
+        "hit_count": 4,
+        "hit_rate": 1.0,
+        "mrr": 0.83333,
+        "all_groups": 4,
+        "covered": 11,
+        "anchors": 11,
+        "coverage": 1.0
+      }
+    },
+    "contriever": {
+      "dense": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 2,
+        "hit_rate": 0.5,
+        "mrr": 0.5,
+        "all_groups": 2,
+        "covered": 4,
+        "anchors": 8,
+        "coverage": 0.5
+      },
+      "dense_pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 48,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.525,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "fts5": {
+        "positive": 4,
+        "page_hit_count": 2,
+        "hits_examined": 25,
+        "hit_count": 2,
+        "hit_rate": 0.5,
+        "mrr": 0.13333,
+        "all_groups": 2,
+        "covered": 4,
+        "anchors": 8,
+        "coverage": 0.5
+      },
+      "fts5_pool": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 37,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.15417,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "legacy_cap4": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 16,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "pool": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 59,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.40625,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "raw_rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.40625,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "reranked": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "rrf": {
+        "positive": 4,
+        "page_hit_count": 4,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.40625,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "selected8": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 32,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      },
+      "with_neighbors": {
+        "positive": 4,
+        "page_hit_count": 3,
+        "hits_examined": 36,
+        "hit_count": 3,
+        "hit_rate": 0.75,
+        "mrr": 0.58333,
+        "all_groups": 3,
+        "covered": 5,
+        "anchors": 8,
+        "coverage": 0.625
+      }
+    }
+  }
+}

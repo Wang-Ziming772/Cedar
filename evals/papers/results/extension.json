@@ -1,0 +1,759 @@
+{
+  "resource": {
+    "limit_mib": 8192,
+    "min_ram_mib": 15543,
+    "min_commit_mib": 38621,
+    "cpu_mask": 983040,
+    "initial_gpu_free_mib": 13432,
+    "min_gpu_free_mib": 9858,
+    "exit_code": 0,
+    "peak_job_mib": 7224,
+    "seconds": 74.52
+  },
+  "source": {
+    "backend": {
+      "sha256": "2da9a1eb6a24445ba5dbaa331a87e42096181bd2a04b282f0a7d52d238d5c2aa",
+      "count": 160
+    },
+    "evaluation": {
+      "sha256": "07514a1cd7d6f3ab8108ed00b9821e44e8af7967ebf116867c6e4a9d5e283991",
+      "count": 24
+    },
+    "desktop": {
+      "sha256": "715f24aaa9dadf33ecd531819b9ceb463ea5346a91d0756789efced78e738a18",
+      "count": 71
+    }
+  },
+  "config": {
+    "mode": "documents",
+    "model": "deepseek-flash",
+    "effort": "high",
+    "timeout": 300,
+    "context": 12000,
+    "answer": 4096,
+    "indexed": true,
+    "dense": "Qwen/Qwen3-Embedding-0.6B",
+    "reranker": "Qwen/Qwen3-Reranker-0.6B",
+    "gold": "5fd21a02a9346445949bfd5f3e1a7a0d71a3400c35f9ced90d3a3cb69ce0fc92",
+    "peak_reserved_mib": 3086,
+    "peak_allocated_mib": 2988
+  },
+  "summary": {
+    "runs": 12,
+    "failed": {},
+    "unanswerable_for_review": [
+      "lost-4",
+      "splade-4",
+      "selfrag-4"
+    ],
+    "positive": 9,
+    "required": 21,
+    "located": {
+      "retrieved": 21,
+      "final_evidence": 20,
+      "cited": 20
+    },
+    "checks_by_application": {
+      "supported": 8,
+      "insufficient": 22,
+      "unchecked": 1
+    },
+    "citations": 24,
+    "citations_on_page": 24,
+    "citations_exact_spans": 24,
+    "all_local_sources": true
+  },
+  "results": [
+    {
+      "id": "lost-1",
+      "kind": "answerable",
+      "seconds": 3.456,
+      "answer_sha256": "a902fad35a4dd7623dcc0632579b2c91692bc605ab36658d484cf06014a23960",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 2,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 6,
+          "quote_sha256": "f5cfd0f014347a9f11787b24745cf1203fd43727536d7a86866de091af0238fc",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S2",
+          "page": 17,
+          "quote_sha256": "103eb755d7aa80e69626697f18113e145774b06a9403bb892deff8267c8c4ce7",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "supported": 1,
+        "insufficient": 1
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "lost-2",
+      "kind": "answerable",
+      "seconds": 6.08,
+      "answer_sha256": "65bcfa2f67c04e95266644466fc11b17f62e48675e57c4d16b05d8385c2870b3",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 3,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1",
+            "S4"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 3,
+          "quote_sha256": "aba8cdaa44837a98f57612364b9c7700cb226cbbaa2d4a1fb0f823badec7065e",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S2",
+          "page": 3,
+          "quote_sha256": "ad74af743287417ee9e8fa430e45f0a4df90e0451134ce779965da8e6db12d9b",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S3",
+          "page": 3,
+          "quote_sha256": "bf82f8f6d4c731fecd2ffbcabe2686f2c03616a43079907b938193218737f0b6",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S5",
+          "page": 3,
+          "quote_sha256": "93d5e0b2b968b544a618cd14b540dbc1baf756d85d8337297d8790f36ff99823",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S4",
+          "page": 3,
+          "quote_sha256": "db27a4d3bef873c9f57c3769d39d59c40ed83f26d84692228703ec6f64855b90",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S7",
+          "page": 3,
+          "quote_sha256": "de03928139615f429b592fc1d3ef27e0c7583d7ba8138f2bd7c00a8d5d15d2cb",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S6",
+          "page": 14,
+          "quote_sha256": "51d182ad02277482e42819331774b24cea5ec3210ee101688a114aa91f78ed1e",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "insufficient": 5,
+        "supported": 1
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "lost-3",
+      "kind": "partial",
+      "seconds": 9.192,
+      "answer_sha256": "a64c293597cede851f34986da94778cd5ea949442aa5958e5fce104500d6b1d0",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": true,
+      "retrieval_rounds": 3,
+      "required": 1,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 6,
+          "quote_sha256": "8754741ef158cfacde4603aa30b069a74478dbce7797d5282d660a7811e07ced",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S2",
+          "page": 6,
+          "quote_sha256": "9747b80218456a32f106f0d8b32e665160c1c1d00ded34f2334767256c4f757d",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S3",
+          "page": 6,
+          "quote_sha256": "ca84f420b2877832c749cb95d0c2d0669b4c4ea3abebbb355109c2a07826bd6d",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "insufficient": 4
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "lost-4",
+      "kind": "unknown",
+      "seconds": 4.53,
+      "answer_sha256": "a37674e40f3ace1455c0530912701eb9828cb7a30d37917d6d4d95bcbe379e53",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 0,
+        "cited": 0
+      },
+      "partial": false,
+      "retrieval_rounds": 3,
+      "required": 0,
+      "located": {
+        "retrieved": {},
+        "context": {},
+        "cited": {}
+      },
+      "citations": [],
+      "checks": {},
+      "withdrawn": 0
+    },
+    {
+      "id": "splade-1",
+      "kind": "answerable",
+      "seconds": 2.199,
+      "answer_sha256": "d34f25ff902816f269fb9e44597fc83a3949771488e97543e7a297849638157e",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 3,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 3,
+          "quote_sha256": "38ffa14f492b5912ae0091cd448b15fd765fbed42c02324db45eea8336fc391d",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "insufficient": 2,
+        "supported": 2
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "splade-2",
+      "kind": "answerable",
+      "seconds": 6.025,
+      "answer_sha256": "65816a76d22923acc24ed579f16eca297eea9d08f04f565e0d7e42ab9e989f92",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 4,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ],
+          "3": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ],
+          "3": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ],
+          "3": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 3,
+          "quote_sha256": "af41005e243f72a939e3cbc2ad339c48e352aa1055b3401fe760f4b093c71ab7",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S7",
+          "page": 3,
+          "quote_sha256": "340adc5c6025966e1c8cd4222cc4484a915392e9287c657cb2a5b5ee8d4bad36",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S3",
+          "page": 3,
+          "quote_sha256": "e5694e7385b387340c58963039e3f16bac05adc79d53ee1385f93ab537d58179",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "insufficient": 5
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "splade-3",
+      "kind": "partial",
+      "seconds": 4.02,
+      "answer_sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 0,
+        "cited": 0
+      },
+      "partial": false,
+      "retrieval_rounds": 3,
+      "required": 1,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ]
+        },
+        "context": {},
+        "cited": {}
+      },
+      "citations": [],
+      "checks": {},
+      "withdrawn": 0
+    },
+    {
+      "id": "splade-4",
+      "kind": "unknown",
+      "seconds": 5.015,
+      "answer_sha256": "d530449ef3b67d749c95c0eec391b157a6a4aaa0551b97d4e0efa1f8ae04fbc2",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 0,
+        "cited": 0
+      },
+      "partial": false,
+      "retrieval_rounds": 3,
+      "required": 0,
+      "located": {
+        "retrieved": {},
+        "context": {},
+        "cited": {}
+      },
+      "citations": [],
+      "checks": {},
+      "withdrawn": 0
+    },
+    {
+      "id": "selfrag-1",
+      "kind": "answerable",
+      "seconds": 2.745,
+      "answer_sha256": "2012de0c9963f87147611604fdd5a37b12ca44931168810afe4af63e2ea16839",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 3,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ],
+          "2": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 7,
+          "quote_sha256": "02fc25124f9bad5f6584705fdc6202fcd151f3d325ba1b6f7823294681dda6bf",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S2",
+          "page": 7,
+          "quote_sha256": "a21e685b8a74c24a40e16a3f36ca622dd5782071d92a46ccad2190b8e68692bc",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S3",
+          "page": 5,
+          "quote_sha256": "af0b253a9e704e15375213abbb561d416a962fec3ca19bd50c52d3c58bc21fff",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "insufficient": 3
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "selfrag-2",
+      "kind": "answerable",
+      "seconds": 5.122,
+      "answer_sha256": "0d6ca19df315c06e47e4d4d1da8a13547547a1532928a321db9466adde00bcac",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": false,
+      "retrieval_rounds": 1,
+      "required": 2,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1"
+          ],
+          "1": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 7,
+          "quote_sha256": "02fc25124f9bad5f6584705fdc6202fcd151f3d325ba1b6f7823294681dda6bf",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S3",
+          "page": 6,
+          "quote_sha256": "1db7f29324e45ebcbcf1ba899141ecba32fa3283b48ee6d14b4bf133c0bb7ccd",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S4",
+          "page": 10,
+          "quote_sha256": "cafdc0ae04eb6e05c122f8fb132c9c811862965b169b8384dc164656708e958e",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "supported": 3,
+        "insufficient": 1,
+        "unchecked": 1
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "selfrag-3",
+      "kind": "partial",
+      "seconds": 6.296,
+      "answer_sha256": "f9305ed54b7fcb888731902e67f11c458dc4cf76e9714c18797f4033aea38ecd",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 1,
+        "cited": 1
+      },
+      "partial": true,
+      "retrieval_rounds": 3,
+      "required": 2,
+      "located": {
+        "retrieved": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "context": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ]
+        },
+        "cited": {
+          "0": [
+            "S1",
+            "S2"
+          ],
+          "1": [
+            "S1"
+          ]
+        }
+      },
+      "citations": [
+        {
+          "key": "S1",
+          "page": 7,
+          "quote_sha256": "8ef34f22b9d4b4c105733c03985b7ad5b2a2106d8155e5faea6b307141a20ce0",
+          "on_page": true,
+          "exact_span": true
+        },
+        {
+          "key": "S2",
+          "page": 7,
+          "quote_sha256": "02fc25124f9bad5f6584705fdc6202fcd151f3d325ba1b6f7823294681dda6bf",
+          "on_page": true,
+          "exact_span": true
+        }
+      ],
+      "checks": {
+        "supported": 1,
+        "insufficient": 1
+      },
+      "withdrawn": 0
+    },
+    {
+      "id": "selfrag-4",
+      "kind": "unknown",
+      "seconds": 4.102,
+      "answer_sha256": "8566f640e2fe4e4fc3bb739ea3dff9166d6fa88aabe5fad06eefa5cc1a814650",
+      "files": {
+        "requested": 1,
+        "retrieved": 1,
+        "included": 0,
+        "cited": 0
+      },
+      "partial": false,
+      "retrieval_rounds": 3,
+      "required": 0,
+      "located": {
+        "retrieved": {},
+        "context": {},
+        "cited": {}
+      },
+      "citations": [],
+      "checks": {},
+      "withdrawn": 0
+    }
+  ]
+}

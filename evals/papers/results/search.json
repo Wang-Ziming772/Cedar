@@ -1,0 +1,70 @@
+{
+  "resource": {
+    "limit_mib": 3072,
+    "min_ram_mib": 17469,
+    "min_commit_mib": 43341,
+    "cpu_mask": 524288,
+    "exit_code": 0,
+    "peak_job_mib": 1095,
+    "seconds": 25.53
+  },
+  "source": {
+    "backend": {
+      "sha256": "78870e1d7857f5e48608ee910945c5be80a0dd659e9a8c813091e6f7ea9be0f2",
+      "count": 161
+    },
+    "evaluation": {
+      "sha256": "bfed018c4371fcb9cb6af81c2a396c311ab195517242f63a52ad62f10fb7df0c",
+      "count": 27
+    },
+    "desktop": {
+      "sha256": "925bbc4cd50d8826b6a6416c5891ab119870d2d18e2e3115c7885d941f55c957",
+      "count": 71
+    }
+  },
+  "answer_sha256": "6651efd4e0645d0b68d8deec84aa47625b41c57d7eb305a94703ebc1439c8d71",
+  "case": "search",
+  "model": "deepseek-flash",
+  "effort": "high",
+  "question": "联网搜索时只用 arxiv.org 原文，查找 Lost in the Middle: How Language Models Use Long Contexts（2307.03172）并打开 PDF。请核对合成 key-value retrieval 实验选了哪三种键值对数量，每种设置测了多少个样本？请附 PDF 物理页码和原文引用。",
+  "seconds": 18.0,
+  "quotes": [
+    {
+      "key": "S1",
+      "page": 6,
+      "url": "https://arxiv.org/pdf/2307.03172",
+      "mime": "application/pdf",
+      "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+      "same_pdf": true,
+      "exact": true
+    }
+  ],
+  "nodes": [
+    "validate_scope",
+    "prepare_question",
+    "react_decision",
+    "react_action",
+    "react_decision",
+    "react_action",
+    "react_decision",
+    "react_action",
+    "react_decision",
+    "grade_and_merge_evidence",
+    "generate_answer",
+    "extract_citations",
+    "validate_citations",
+    "persist_result"
+  ],
+  "search_calls": 1,
+  "search_results": 5,
+  "pages_attempted": 1,
+  "evidence_pages": [
+    2,
+    6,
+    7
+  ],
+  "local_retrievals": 0,
+  "loaded_torch": true,
+  "loaded_embedding": null,
+  "loaded_reranker": null
+}

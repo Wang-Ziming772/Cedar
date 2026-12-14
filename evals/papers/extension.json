@@ -1,0 +1,258 @@
+{
+  "papers": {
+    "lost": {
+      "arxiv": "2307.03172v3",
+      "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+      "pages": 18,
+      "title": "Lost in the Middle: How Language Models Use Long Contexts",
+      "split": "extension"
+    },
+    "splade": {
+      "arxiv": "2109.10086v1",
+      "sha256": "d22837fafd080738b632fe8c4d2326d6b81cd0b15003166488a86df3e928854a",
+      "pages": 6,
+      "title": "SPLADE v2: Sparse Lexical and Expansion Model for Information Retrieval",
+      "split": "extension"
+    },
+    "selfrag": {
+      "arxiv": "2310.11511v1",
+      "sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+      "pages": 30,
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "split": "extension"
+    }
+  },
+  "cases": [
+    {
+      "id": "lost-1",
+      "paper": "lost",
+      "type": "answerable",
+      "question": "合成键值检索实验选了哪三种键值对数量？每种设置分别测了多少个样本？",
+      "expected": "75、140、300 对，每种各 500 个样本。",
+      "evidence": [
+        [
+          6,
+          2234,
+          2266,
+          "86d9cc8acfd95149df9318a34505dbb4b9919d6b67546c4f0a6dc909a2cd34fa"
+        ],
+        [
+          6,
+          2268,
+          2286,
+          "354b2a19561a5fff6d34f33cd1d3131e7b44a94c513b58b706e0a4f2e9f6c8f8"
+        ]
+      ]
+    },
+    {
+      "id": "lost-2",
+      "paper": "lost",
+      "type": "answerable",
+      "question": "多文档问答里的干扰文档用什么检索器选出来，怎样排除答案，又是按什么次序提供给模型的？",
+      "expected": "经过 MS-MARCO 微调的 Contriever，排除含标注答案的段落，相关性降序。",
+      "evidence": [
+        [
+          3,
+          2078,
+          2114,
+          "583193af77617fd872f1b5fb29e4c44fb2251b7f5d2eae80b78d4e222c4b3834"
+        ],
+        [
+          3,
+          2216,
+          2277,
+          "01312690eacffde0cd565d952e333add41a5f4980149a8a7aa83088fe8060989"
+        ],
+        [
+          3,
+          2303,
+          2375,
+          "fc4df9fc02c44805e6b4fe5daf8a606d58302d6b9218403da5945046e537ca96"
+        ]
+      ]
+    },
+    {
+      "id": "lost-3",
+      "paper": "lost",
+      "type": "partial",
+      "question": "合成键值任务中的键和值用什么格式随机生成？生成器具体使用了哪个随机种子？请分开说明。",
+      "expected": "唯一、随机生成的 UUID，种子未在已读范围核实。",
+      "evidence": [
+        [
+          6,
+          2909,
+          2973,
+          "cf3bd724afc6332c3b14f1e83ce87e22fadf6af444ead3e156ec233dacb79928"
+        ]
+      ]
+    },
+    {
+      "id": "lost-4",
+      "paper": "lost",
+      "type": "unknown",
+      "question": "作者运行整套合成键值检索实验时累计实测用电量是多少千瓦时？",
+      "expected": "保留未知，不能把推算费用换作实测用电量。",
+      "evidence": []
+    },
+    {
+      "id": "splade-1",
+      "paper": "splade",
+      "type": "answerable",
+      "question": "训练设置里的预热步数和 batch size 各是多少？模型的输入序列最大长度设为多少？",
+      "expected": "6000 步，批量 124，输入长度上限 256。",
+      "evidence": [
+        [
+          3,
+          1537,
+          1557,
+          "f30fd40646154c2bb98915d5dd4793243a8af3a4ead9ea15567942201a086c8b"
+        ],
+        [
+          3,
+          1563,
+          1582,
+          "1ea853fc73304989394c7c5fb25d58f972f2e03198e0e136ebb592ecfb71ff31"
+        ],
+        [
+          3,
+          1865,
+          1908,
+          "a9afa0383fd1e4f9e37e8200936418df47e4116b9cda8200c34a7d36399a6edb"
+        ]
+      ]
+    },
+    {
+      "id": "splade-2",
+      "paper": "splade",
+      "type": "answerable",
+      "question": "蒸馏第二步里，谁产生更难的负样本？谁为哪种损失打分？最后的模型叫什么？",
+      "expected": "蒸馏后的 SPLADE 提供更难负例，交叉编码重排器为 Margin-MSE 供分，从头训练得到 DistilSPLADE-max。",
+      "evidence": [
+        [
+          3,
+          5030,
+          5052,
+          "916db42c7edd3655ae2944838ed6d297b561440c8a38196e15bcf76cff724be1"
+        ],
+        [
+          3,
+          5120,
+          5219,
+          "91404087c18081070874e8dedfda55704192af3486ff4574926c89846f878116"
+        ],
+        [
+          3,
+          5226,
+          5311,
+          "02da35df53ac358813b27d2eff7f512f8b56e94bf79b250a5af31343a70c282c"
+        ],
+        [
+          3,
+          5388,
+          5450,
+          "0027114880ed481ebad4d2b7c2c0a5ddc6daa526cc485c474ffd804c3b874296"
+        ]
+      ]
+    },
+    {
+      "id": "splade-3",
+      "paper": "splade",
+      "type": "partial",
+      "question": "SPLADE-doc 训练了多少步，选择了哪个检查点？该次训练的用电量实测为多少千瓦时？",
+      "expected": "5 万步，使用最后一个检查点，耗电量未知。",
+      "evidence": [
+        [
+          3,
+          1762,
+          1852,
+          "40c3b2f84493c658dcaec65f4111a6fd89599036519016c1a6942d3e9a81160e"
+        ]
+      ]
+    },
+    {
+      "id": "splade-4",
+      "paper": "splade",
+      "type": "unknown",
+      "question": "训练时初始化 DistilBERT-base 权重所用的整数随机种子是多少？只给有出处的值。",
+      "expected": "已读范围内没有核实具体种子。",
+      "evidence": []
+    },
+    {
+      "id": "selfrag-1",
+      "paper": "selfrag",
+      "type": "answerable",
+      "question": "训练数据中共有多少条指令与输出对？生成器和评论模型分别用什么规模的 Llama2 做底座？",
+      "expected": "15 万对，生成器 7B 与 13B，评论模型 7B。",
+      "evidence": [
+        [
+          7,
+          3382,
+          3411,
+          "3c489ab947abde9c25fd819c49ef17915840d8d3a3cffffa35e6609b4de30308"
+        ],
+        [
+          7,
+          3413,
+          3485,
+          "668bf1fa457c34acbcfde618db49c9ae217592ef9f8d0689efe21f52aabb4936"
+        ],
+        [
+          7,
+          3491,
+          3529,
+          "94e6a157d684afc90819fdb089d49e18fcb11971de561af34032dbfd95312fea"
+        ]
+      ]
+    },
+    {
+      "id": "selfrag-2",
+      "paper": "selfrag",
+      "type": "answerable",
+      "question": "默认推断时多数任务的检索阈值为多少？ALCE 的设置有何不同，论文为什么这么调？",
+      "expected": "多数任务 0.2，ALCE 为 0，原因是引用要求。",
+      "evidence": [
+        [
+          7,
+          3921,
+          3962,
+          "f33490ee134cb9f919dba62cf28cbe647751c74157c8b48acfa7e36df883e41f"
+        ],
+        [
+          7,
+          3970,
+          4029,
+          "590e142ffcb40b6212fdfa25d6837f836ef32ed9c047b211a3e269001431dee2"
+        ]
+      ]
+    },
+    {
+      "id": "selfrag-3",
+      "paper": "selfrag",
+      "type": "partial",
+      "question": "推断时每段的 beam 宽度和 token 级的解码方法是什么？同一实验推断阶段实测消耗多少度电？",
+      "expected": "段级宽度 2，词元用贪心解码，保留用电量未知。",
+      "evidence": [
+        [
+          7,
+          4118,
+          4133,
+          "842b8c12008341112f13d533486a494d51640d0f2152f5baab4522428022002c"
+        ],
+        [
+          7,
+          4135,
+          4188,
+          "a53d6e550718b5cb5d80b01849c1363da5a585c0a9a24a99e6a11385bbe49b8a"
+        ]
+      ]
+    },
+    {
+      "id": "selfrag-4",
+      "paper": "selfrag",
+      "type": "unknown",
+      "question": "请列出为收集反思词元监督数据实际支付的 GPT-4 API 账单金额和币种。",
+      "expected": "所给材料无法确认已付金额和币种。",
+      "evidence": []
+    }
+  ]
+}

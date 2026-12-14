@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Cedar Atelier Design System — Tokens & Theme Foundations
+   Original Desktop Aesthetic: Obsidian Slate (Dark) & Warm Parchment (Light)
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Architectural Surface Layers */
+  --bg-frame: #0b0d0e;
+  --bg-rail: #101316;
+  --bg-canvas: #14181c;
+  --bg-surface: #1a1f24;
+  --bg-surface-hover: #21272e;
+  --bg-surface-active: #262d35;
+  --bg-elevated: #1f252b;
+  --bg-inset: #0e1114;
+  --bg-backdrop: rgba(5, 7, 9, 0.68);
+
+  /* Hairline Borders & Specular Highlights */
+  --border-subtle: rgba(255, 255, 255, 0.065);
+  --border-default: rgba(255, 255, 255, 0.105);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* Typography Hierarchy */
+  --text-primary: #eef1f3;
+  --text-secondary: #9aa3ac;
+  --text-muted: #677079;
+  --text-inverse: #09110d;
+
+  /* Signature Brand — Botanical Cedar / Mineral Jade */
+  --accent-primary: #3eb489;
+  --accent-primary-hover: #4ec499;
+  --accent-primary-soft: rgba(62, 180, 137, 0.13);
+  --accent-primary-border: rgba(62, 180, 137, 0.34);
+
+  /* Agent Reasoning & Telemetry — Mineral Amber */
+  --accent-amber: #df9253;
+  --accent-amber-soft: rgba(223, 146, 83, 0.13);
+  --accent-amber-border: rgba(223, 146, 83, 0.32);
+
+  /* Semantic Audit States */
+  --status-supported: #3eb489;
+  --status-supported-bg: rgba(62, 180, 137, 0.13);
+  --status-supported-border: rgba(62, 180, 137, 0.32);
+
+  --status-conflict: #e56464;
+  --status-conflict-bg: rgba(229, 100, 100, 0.13);
+  --status-conflict-border: rgba(229, 100, 100, 0.32);
+
+  --status-unverified: #df9b48;
+  --status-unverified-bg: rgba(223, 155, 72, 0.13);
+  --status-unverified-border: rgba(223, 155, 72, 0.32);
+
+  /* Source Role Markers */
+  --role-old: #7f98bd;
+  --role-old-bg: rgba(127, 152, 189, 0.14);
+  --role-new: #3eb489;
+  --role-new-bg: rgba(62, 180, 137, 0.14);
+  --role-web: #5aa9e6;
+  --role-web-bg: rgba(90, 169, 230, 0.14);
+
+  /* Archival Excerpt Highlight */
+  --excerpt-mark-bg: rgba(62, 180, 137, 0.22);
+  --excerpt-mark-border: #3eb489;
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 22px 54px rgba(0, 0, 0, 0.62), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Warm Archival Parchment & Editorial Ink */
+  --bg-frame: #e6e2d8;
+  --bg-rail: #efece3;
+  --bg-canvas: #f7f5ef;
+  --bg-surface: #ffffff;
+  --bg-surface-hover: #f2efe7;
+  --bg-surface-active: #eae6dc;
+  --bg-elevated: #ffffff;
+  --bg-inset: #f0ede4;
+  --bg-backdrop: rgba(24, 23, 20, 0.38);
+
+  --border-subtle: rgba(28, 27, 23, 0.075);
+  --border-default: rgba(28, 27, 23, 0.13);
+  --border-strong: rgba(28, 27, 23, 0.23);
+  --specular-top: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+
+  --text-primary: #191816;
+  --text-secondary: #57534c;
+  --text-muted: #868177;
+  --text-inverse: #ffffff;
+
+  --accent-primary: #1d7a58;
+  --accent-primary-hover: #166548;
+  --accent-primary-soft: rgba(29, 122, 88, 0.1);
+  --accent-primary-border: rgba(29, 122, 88, 0.28);
+
+  --accent-amber: #b86222;
+  --accent-amber-soft: rgba(184, 98, 34, 0.1);
+  --accent-amber-border: rgba(184, 98, 34, 0.28);
+
+  --status-supported: #1d7a58;
+  --status-supported-bg: rgba(29, 122, 88, 0.1);
+  --status-supported-border: rgba(29, 122, 88, 0.28);
+
+  --status-conflict: #c53939;
+  --status-conflict-bg: rgba(197, 57, 57, 0.09);
+  --status-conflict-border: rgba(197, 57, 57, 0.28);
+
+  --status-unverified: #b06918;
+  --status-unverified-bg: rgba(176, 105, 24, 0.1);
+  --status-unverified-border: rgba(176, 105, 24, 0.28);
+
+  --role-old: #466186;
+  --role-old-bg: rgba(70, 97, 134, 0.11);
+  --role-new: #1d7a58;
+  --role-new-bg: rgba(29, 122, 88, 0.11);
+  --role-web: #2266ad;
+  --role-web-bg: rgba(34, 102, 173, 0.11);
+
+  --excerpt-mark-bg: rgba(29, 122, 88, 0.15);
+  --excerpt-mark-border: #1d7a58;
+
+  --shadow-sm: 0 1px 2px rgba(24, 22, 18, 0.06);
+  --shadow-md: 0 8px 24px rgba(24, 22, 18, 0.1), 0 1px 3px rgba(24, 22, 18, 0.06);
+  --shadow-lg: 0 22px 52px rgba(24, 22, 18, 0.18), 0 2px 8px rgba(24, 22, 18, 0.08);
+}
+
+:root {
+  /* Typography Stacks */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'HarmonyOS Sans SC', 'PingFang SC',
+    'Microsoft YaHei UI', 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono',
+    monospace;
+
+  /* Radii & Rhythm */
+  --radius-xs: 5px;
+  --radius-sm: 7px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Layout Dimensions */
+  --topbar-height: 40px;
+  --rail-width: 268px;
+  --inspector-width: 410px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

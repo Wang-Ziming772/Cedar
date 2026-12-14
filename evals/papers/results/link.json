@@ -1,0 +1,74 @@
+{
+  "resource": {
+    "limit_mib": 3072,
+    "min_ram_mib": 17440,
+    "min_commit_mib": 43313,
+    "cpu_mask": 524288,
+    "exit_code": 0,
+    "peak_job_mib": 1094,
+    "seconds": 20.53
+  },
+  "source": {
+    "backend": {
+      "sha256": "78870e1d7857f5e48608ee910945c5be80a0dd659e9a8c813091e6f7ea9be0f2",
+      "count": 161
+    },
+    "evaluation": {
+      "sha256": "92ace32f9e709144cf0a4c8d0ed19e48affd41e3251fe44b3fb51e18aac96df4",
+      "count": 27
+    },
+    "desktop": {
+      "sha256": "925bbc4cd50d8826b6a6416c5891ab119870d2d18e2e3115c7885d941f55c957",
+      "count": 71
+    }
+  },
+  "answer_sha256": "a82b9cb93193286cd34dcb7c55f20a05e8618180df0c0df8be9fabb26d44dcf5",
+  "case": "link",
+  "model": "deepseek-flash",
+  "effort": "high",
+  "question": "仅用 https://arxiv.org/pdf/2307.03172v3 这篇论文。请核对合成 key-value retrieval 实验选了哪三种键值对数量，每种设置测了多少个样本？请附 PDF 物理页码和原文引用。",
+  "seconds": 12.773,
+  "quotes": [
+    {
+      "key": "S1",
+      "page": 6,
+      "url": "https://arxiv.org/pdf/2307.03172v3",
+      "mime": "application/pdf",
+      "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+      "same_pdf": true,
+      "exact": true
+    }
+  ],
+  "nodes": [
+    "validate_scope",
+    "prepare_question",
+    "react_decision",
+    "react_action",
+    "react_decision",
+    "react_action",
+    "react_action",
+    "react_decision",
+    "react_action",
+    "react_action",
+    "react_decision",
+    "grade_and_merge_evidence",
+    "generate_answer",
+    "extract_citations",
+    "validate_citations",
+    "persist_result"
+  ],
+  "search_calls": 0,
+  "search_results": 0,
+  "pages_attempted": 1,
+  "evidence_pages": [
+    1,
+    2,
+    5,
+    6,
+    7
+  ],
+  "local_retrievals": 0,
+  "loaded_torch": true,
+  "loaded_embedding": false,
+  "loaded_reranker": false
+}

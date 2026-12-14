@@ -1,0 +1,170 @@
+{
+  "sqlite_python-old": {
+    "url": "https://docs.python.org/3.11/library/sqlite3.html",
+    "final_url": "https://docs.python.org/3.11/library/sqlite3.html",
+    "retrieved_at": "2026-11-20T14:40:06.488205+00:00",
+    "html_sha256": "d85840c64dce31026a463e64234e4d395bfaa71fadc3475a9d3eec50f9fba61a",
+    "sha256": "a3426e9929c8fc543d98db2d39ff4f1f0c365bff8b0031cb8a04ab663eecd7b4",
+    "file": "sqlite_python-old.md"
+  },
+  "sqlite_python-new": {
+    "url": "https://docs.python.org/3.12/library/sqlite3.html",
+    "final_url": "https://docs.python.org/3.12/library/sqlite3.html",
+    "retrieved_at": "2026-11-20T14:40:05.615185+00:00",
+    "html_sha256": "cf425fd15be3911c9bffd72332a6cf247afb30edd0ef1d14d3176c812d246ec8",
+    "sha256": "76d267c86a716fcab6b014112e1467f36fbd458d4400ca133624199e0acd0b65",
+    "file": "sqlite_python-new.md"
+  },
+  "sqlite_python-official": {
+    "url": "https://docs.python.org/3.12/whatsnew/3.12.html#sqlite3",
+    "final_url": "https://docs.python.org/3.12/whatsnew/3.12.html#sqlite3",
+    "retrieved_at": "2026-11-20T14:40:06.416538+00:00",
+    "html_sha256": "87db8e5968c889712b25b603faf1a4e1c9c04e579517c63e85cc6459d052f255",
+    "sha256": "9fb4844046c79269f23f00ec3a4a5ed2a24e12a7ecbb886878a18ec7ea0ea859",
+    "file": "sqlite_python-official.md"
+  },
+  "pathlib-old": {
+    "url": "https://docs.python.org/3.11/library/pathlib.html",
+    "final_url": "https://docs.python.org/3.11/library/pathlib.html",
+    "retrieved_at": "2026-11-20T14:40:05.829519+00:00",
+    "html_sha256": "fa93bee9a3f3ad613e01decbb31e35ad0f0903978dacdfbdd9996fe16bd82fe1",
+    "sha256": "47d6b7b29cd68b043c962c14fc162d29a9230012bfb4477f86e08e476d4e006a",
+    "file": "pathlib-old.md"
+  },
+  "pathlib-new": {
+    "url": "https://docs.python.org/3.12/library/pathlib.html",
+    "final_url": "https://docs.python.org/3.12/library/pathlib.html",
+    "retrieved_at": "2026-11-20T14:40:05.423807+00:00",
+    "html_sha256": "7f0bc9f819ef99fa7059b452e563646546b839bd8ce50d7e4884d68feeb143ab",
+    "sha256": "1ffa0dbc8a4861e35cb1135caac4feef0b8ad08a39739391ac9d5434c5c1c3a3",
+    "file": "pathlib-new.md"
+  },
+  "argparse-old": {
+    "url": "https://docs.python.org/3.12/library/argparse.html",
+    "final_url": "https://docs.python.org/3.12/library/argparse.html",
+    "retrieved_at": "2026-11-20T14:40:06.113645+00:00",
+    "html_sha256": "0390c38500f9aab62942a72fc9a66f91dc40e0176d9445d106235ef135f23aff",
+    "sha256": "f5ecf71626648e9c90ddeb3f7a185d7d7ab4027eb0fa9986598716dffdc7b186",
+    "file": "argparse-old.md"
+  },
+  "argparse-new": {
+    "url": "https://docs.python.org/3.13/library/argparse.html",
+    "final_url": "https://docs.python.org/3.13/library/argparse.html",
+    "retrieved_at": "2026-11-20T14:40:06.741719+00:00",
+    "html_sha256": "e5ca8e2e417694c776b22b250468c18427357cab0a3b1754e85534d270e04634",
+    "sha256": "27d941dd96fb547344a8222b7aa98ea0a8622dd461ebdf762022188bf1168f6d",
+    "file": "argparse-new.md"
+  },
+  "django-old": {
+    "url": "https://docs.djangoproject.com/en/4.2/releases/4.2/",
+    "final_url": "https://docs.djangoproject.com/en/4.2/releases/4.2/",
+    "retrieved_at": "2026-11-20T14:40:06.660716+00:00",
+    "html_sha256": "8d7b25765a40be5dd14c0d18816d241516806add01bb952342f8603be7da82d7",
+    "sha256": "3c1d8e377b0717b119246ce31bfd3b58af8b5a376e352d5d6fe2a927354573c4",
+    "file": "django-old.md"
+  },
+  "django-new": {
+    "url": "https://docs.djangoproject.com/en/5.2/releases/5.0/",
+    "final_url": "https://docs.djangoproject.com/en/5.2/releases/5.0/",
+    "retrieved_at": "2026-11-20T14:40:08.210857+00:00",
+    "html_sha256": "4c4d4221a9fbe834fbab1dcc75921fa8b4ef1822a23e464b0237aa4286f717fd",
+    "sha256": "44532085d17f51131c33fe7a8a00901b80ff8b470292d4f4f7856e4f21ba4dc5",
+    "file": "django-new.md"
+  },
+  "numpy-old": {
+    "url": "https://numpy.org/doc/1.26/release/1.26.0-notes.html",
+    "final_url": "https://numpy.org/doc/1.26/release/1.26.0-notes.html",
+    "retrieved_at": "2026-11-20T14:40:07.168034+00:00",
+    "html_sha256": "09271e5e6e208e29ba53d819e8f92cb69ab9ad416185e23163ca1062ca9ce6e6",
+    "sha256": "e4d617c6e04e5c914b09fbc75344c5e18b686f1ed48c0a9f22cc4179141ccec1",
+    "file": "numpy-old.md"
+  },
+  "numpy-new": {
+    "url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html",
+    "final_url": "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html",
+    "retrieved_at": "2026-11-20T14:40:07.708010+00:00",
+    "html_sha256": "6de103c47cd153c71550011a61d80406ab2b9e616891de7dba3b5b28dee14260",
+    "sha256": "7b03af57d31cd6d23ee642e788aaba51c1ddfa6916032365aae63b05a24da058",
+    "file": "numpy-new.md"
+  },
+  "pandas-old": {
+    "url": "https://pandas.pydata.org/docs/whatsnew/v2.2.0.html",
+    "final_url": "https://pandas.pydata.org/docs/whatsnew/v2.2.0.html",
+    "retrieved_at": "2026-11-20T14:40:09.154848+00:00",
+    "html_sha256": "cc92ef9c0bbd92168e46f58d0a6e17ca155d57095f1d22e06a38a42c34cf8f1a",
+    "sha256": "28d07d03a7aa25873056c92c98d054aff8ce71ab264b7c527d0a4832aad5719a",
+    "file": "pandas-old.md"
+  },
+  "pandas-new": {
+    "url": "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html",
+    "final_url": "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html",
+    "retrieved_at": "2026-11-20T14:40:09.027899+00:00",
+    "html_sha256": "e01aa79860f25922ce67a515a51cdc31c7363dac9e0d67a336c078bd64d45a6e",
+    "sha256": "8ab7792b5f86ea284f94013420e9b1a92b4116ceb075c170defe0660cf103f00",
+    "file": "pandas-new.md"
+  },
+  "go-old": {
+    "url": "https://go.dev/doc/go1.21",
+    "final_url": "https://go.dev/doc/go1.21",
+    "retrieved_at": "2026-11-20T14:40:08.129386+00:00",
+    "html_sha256": "e6fc7240003d7f343cde523ee5fb89c24f3064a20d8e2d1f2a5fd3923e71e5e0",
+    "sha256": "65e06948cafa6f04852233517102b92e5d02cf0e0d6102d8042540a519421a23",
+    "file": "go-old.md"
+  },
+  "go-new": {
+    "url": "https://go.dev/doc/go1.22",
+    "final_url": "https://go.dev/doc/go1.22",
+    "retrieved_at": "2026-11-20T14:40:08.402508+00:00",
+    "html_sha256": "35a57ba0b3be94528c7a352c813a2e7c097a9ae464ef5d676fd06d06da04610f",
+    "sha256": "01af888428012d417b5316c8f9a39dd0e969737f47e020552187ce2427b0a7e5",
+    "file": "go-new.md"
+  },
+  "rust-old": {
+    "url": "https://doc.rust-lang.org/1.84.0/releases.html#version-1840-2025-01-09",
+    "final_url": "https://doc.rust-lang.org/1.84.0/releases.html#version-1840-2025-01-09",
+    "retrieved_at": "2026-11-20T14:40:11.781938+00:00",
+    "html_sha256": "c87c5f4316c0318569965091a5692164fafcf936be83b58e53534f19cdd884f6",
+    "sha256": "071de9ba0d8c01bbfbe1aa6336bbfbefe717d318cafed018e55c432d8aa4134b",
+    "file": "rust-old.md"
+  },
+  "rust-new": {
+    "url": "https://doc.rust-lang.org/1.85.0/releases.html#version-1850-2025-02-20",
+    "final_url": "https://doc.rust-lang.org/1.85.0/releases.html#version-1850-2025-02-20",
+    "retrieved_at": "2026-11-20T14:40:11.609949+00:00",
+    "html_sha256": "d18a25c437fdc67231f8d3e78d4e6a596dc8bb7f40a3857381fd2df85dbfca28",
+    "sha256": "3da6a79fc0b1619aaeb7023d5a91769e43f36d1288e14f8a4102f7b012ec7785",
+    "file": "rust-new.md"
+  },
+  "sqlite-old": {
+    "url": "https://sqlite.org/releaselog/3_45_0.html",
+    "final_url": "https://sqlite.org/releaselog/3_45_0.html",
+    "retrieved_at": "2026-11-20T14:40:11.133864+00:00",
+    "html_sha256": "bcc8aaac97ea521887a3afb74b96fe1525ec0378efa71fc1289d3bd27285bfb7",
+    "sha256": "c617517446175aef73f2741b39719ca60c22f4812eebc4ada20929d8b7287a5c",
+    "file": "sqlite-old.md"
+  },
+  "sqlite-new": {
+    "url": "https://sqlite.org/releaselog/3_46_0.html",
+    "final_url": "https://sqlite.org/releaselog/3_46_0.html",
+    "retrieved_at": "2026-11-20T14:40:11.133864+00:00",
+    "html_sha256": "a68504f428de9136814119f859bc10c48f509d324276a8f02106a9c375edb4d0",
+    "sha256": "1f005191b9694a5e44112ad234c34eebff880d424872c79db17d389da12ab445",
+    "file": "sqlite-new.md"
+  },
+  "tidb-old": {
+    "url": "https://docs.pingcap.com/zh/tidb/stable/release-8.4.0/",
+    "final_url": "https://docs.pingcap.com/zh/tidb/stable/release-8.4.0/",
+    "retrieved_at": "2026-11-20T14:40:11.008630+00:00",
+    "html_sha256": "db303617d7b956b93f8600ce09c554603f6b2607df0fa3d9b8799e10ae282645",
+    "sha256": "3626ec1392e60ba22d4cd4aad15db05a5e0828d39c2c71643fe8992a8ba88311",
+    "file": "tidb-old.md"
+  },
+  "tidb-new": {
+    "url": "https://docs.pingcap.com/zh/tidb/stable/release-8.5.0/",
+    "final_url": "https://docs.pingcap.com/zh/tidb/stable/release-8.5.0/",
+    "retrieved_at": "2026-11-20T14:40:10.243153+00:00",
+    "html_sha256": "f903945467bd5a9f6292850844f15d8352484b0ec2a6a9a151fa822de1f1d0f8",
+    "sha256": "f5fe628816ec62e60a30bfae238b7e28f16abadf52ad4ef88b35a9b80dbaa984",
+    "file": "tidb-new.md"
+  }
+}

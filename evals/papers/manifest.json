@@ -1,0 +1,72 @@
+{
+  "monobert": {
+    "title": "Passage Re-ranking with BERT",
+    "arxiv": "1901.04085v5",
+    "sha256": "b3f05b72d6d24b00761fb0a7363b6e7a10dac22b7f0abfaf4f5025bea7f8e22e",
+    "pages": 5,
+    "split": "dev"
+  },
+  "monot5": {
+    "title": "Document Ranking with a Pretrained Sequence-to-Sequence Model",
+    "arxiv": "2003.06713v1",
+    "sha256": "49cfcb0bcf6c5ea6b9efdb30a070c4f4268839d52e74ad5c3e27872cace61a3e",
+    "pages": 8,
+    "split": "dev"
+  },
+  "colbert": {
+    "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+    "arxiv": "2004.12832v2",
+    "sha256": "2e487d9b96e3c2e5e286d843e98a066adc0442faa3a6e8ddbd1771221bf9ae14",
+    "pages": 10,
+    "split": "dev"
+  },
+  "dpr": {
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "arxiv": "2004.04906v3",
+    "sha256": "3e67fc1a9977715acf722d85f0b7d124b03715e975f6310a4d6c12094190912f",
+    "pages": 13,
+    "split": "dev"
+  },
+  "m3": {
+    "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+    "arxiv": "2402.03216v5",
+    "sha256": "eb38e53565da260dc1f3d49708f45441936447a7f3c7d7ef025ff62ea3e1e575",
+    "pages": 18,
+    "split": "holdout"
+  },
+  "ance": {
+    "title": "Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval",
+    "arxiv": "2007.00808v2",
+    "sha256": "3ffc05cd484c56e33fc8806b17df9607043b336dd5c6c6ede83cd87955d23f1f",
+    "pages": 16,
+    "split": "holdout"
+  },
+  "realm": {
+    "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+    "arxiv": "2002.08909v1",
+    "sha256": "0ec1a7ab3de5514c6d3baa8af0322816d4ee7cd4c14b9f2c450cbc9da9e6b363",
+    "pages": 12,
+    "split": "holdout"
+  },
+  "rag": {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "arxiv": "2005.11401v4",
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "pages": 19,
+    "split": "holdout"
+  },
+  "hyde": {
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "arxiv": "2212.10496v1",
+    "sha256": "dc0ae3c5584ed146beee122e6a9ad9c48547dde048d53e9be8435d8f1d354531",
+    "pages": 11,
+    "split": "holdout"
+  },
+  "contriever": {
+    "title": "Unsupervised Dense Information Retrieval with Contrastive Learning",
+    "arxiv": "2112.09118v4",
+    "sha256": "7407131fd633561d8eab8701e43ca81061960b6642ae180eb86a3f367b2b8408",
+    "pages": 21,
+    "split": "holdout"
+  }
+}

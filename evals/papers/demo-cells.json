@@ -1,0 +1,44 @@
+{
+  "monobert": {
+    "page": 3,
+    "table": "1",
+    "splits": ["Dev", "Eval"],
+    "rows": [
+      ["BM25 (Lucene, no tuning)", "16.7", "16.5"],
+      ["BM25 (Anserini, tuned)", null, null],
+      ["Co-PACRR⋆ (MacAvaney et al., 2017)", null, null],
+      ["KNRM (Xiong et al., 2017)", "21.8", "19.8"],
+      ["Conv-KNRM (Dai et al., 2018)", "29.0", "27.1"],
+      ["IRNet†", "27.8", "28.1"],
+      ["BERT Base", "34.7", null],
+      ["BERT Large", "36.5", "35.8"]
+    ]
+  },
+  "colbert": {
+    "page": 7,
+    "table": "1",
+    "splits": ["Dev", "Eval"],
+    "rows": [
+      ["BM25 (official)", "16.7", "16.5"],
+      ["KNRM", "19.8", "19.8"],
+      ["Duet", "24.3", "24.5"],
+      ["fastText+ConvKNRM", "29.0", "27.7"],
+      ["BERTbase [25]", "34.7", null],
+      ["BERTbase (our training)", "36.0", null],
+      ["BERTlarge [25]", "36.5", "35.9"],
+      ["ColBERT (over BERTbase)", "34.9", "34.9"]
+    ]
+  },
+  "monot5": {
+    "page": 4,
+    "table": "1",
+    "splits": ["development set"],
+    "rows": [
+      ["BM25", ".184"],
+      ["+ BERT-large [10]", ".372"],
+      ["+ T5-base", ".363"],
+      ["+ T5-large", ".383"],
+      ["+ T5-3B", ".382"]
+    ]
+  }
+}

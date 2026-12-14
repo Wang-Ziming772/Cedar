@@ -1,0 +1,2 @@
+sources/*.md -text -whitespace
+snapshots.json text eol=lf
